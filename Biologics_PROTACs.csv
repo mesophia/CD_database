@@ -1,0 +1,9 @@
+BiologicID,TargetID,TargetName,Name,ClinicalStatus,Company,References,Warhead,Linker,E3Ligand
+B101,T044,CD135,Emirodatamab,Discontinued,NULL,https://doi.org/10.1016/j.ejmech.2024.116237,FLT3 inhibitor ( Quizartinib-derived scaffold), Piperazine ring and a piperidine ring connected by an amide linkage,Pomalidomide
+B107,T058,CD147,NULL,NULL,NULL,https://doi.org/10.1016/j.bioorg.2020.104453,Pseudolaric acid B,"1,2 diaminoethane",thalidomide
+B136,T157,CD221,Lonigutamab,Phase 2/3,Acelyrin,https://doi.org/10.3390/molecules25081948, Pyrimidopyrazine-based IGF-1R inhibitor,PEG chain based linker,Pomalidomide
+B160,T185,CD246,NULL,NULL,NULL,https://doi.org/10.1016/j.bioorg.2023.106556,Ceritinib (ALK inhibitor),Piperazine- and amide-based linker,Pomalidomide
+B188,T211,CD274,Acasunlimab,Phase 1/2,Genmab,https://doi.org/10.1016/j.ejmech.2020.112377,Resorcinol diphenyl ether-based,Piperazine-amide-alkyl chain-amide linker,Pomalidomide
+B227,T216,CD279,Abazistobart,Phase 2,Sunshine Guojian Pharmaceutical (Shanghai),https://doi.org/10.1038/s41419-022-05375-7, Target Protein Recognition (TPR) Peptide sequence,Peptide Linker(with cell-penetrating peptide (CPP)  to enhance membrane permeability),E3 ligase Recruitment Peptide (ERP) sequence
+B262,T254,CD309,Inlecitug,NULL,NULL, https://doi.org/10.1002/cbdv.202400753,Rhein Derivative,PEG chain,Pomalidomide
+B279,T284,CD340,Anbenitamab, Phase 3,Alphamab Oncology,https://doi.org/10.1016/j.ejmech.2022.114775,Tucatinib analog,heptyl-piperazine-propyl ether,"CRBN (Cereblon) E3 ligase ligand (2-(2,6-dioxopiperidin-3-yl)isoindoline-1,3-dione)"

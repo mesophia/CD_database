@@ -1,0 +1,341 @@
+Inhibitor_ID,TargetName,Inhibitor_Name,SMILES,Clinical_Status,Core_Moeity,Type_of_Molecule,Molecular_Weight,XLogP3,TPSA,HBD_Count,HBA_Count,Rotatable_Bond_Count,Image_File
+I002,CD39,1-Amino-2-Sulfo-4-(2-Naphthylamino) Anthraquinone (Ⅲ),O=C(C1=C2C=CC=C1)C3=C(NC4=CC=C5C=CC=CC5=C4)C=C(S(=O)(O)=O)C(N)=C3C2=O,,,Anthraquinone Derivatives,444.46,,,3,5,3,1-Amino-2-.jpg
+I003,CD95,1540-14,CN(CC1CCCN1CCC2=CC=C(OC)C=C2)[C@H](CC3CCCCC3)CNC(NC4=CC=CC=C4)=O,,Polyphenylureas,Small Molecule,,6.65,56.84,,,,1540-14.jpg
+I004,CD1D,"3Alpha,6Beta,7Beta,12Alpha-Tetrahydroxy-5Beta-Cholan-24-Oic Acid",C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@H]([C@H]([C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)O)C,,Sphingolipids,Small Molecule,424.6,2.6,118,5,6,4,"3Alpha,6Be.jpg"
+I005,CD73,"4-({5-[4-Chloro-1-(2H-Indazol-6-Yl)-1H-1,2,3-Benzotriazol-6-Yl]-1H-Pyrazol-1-Yl}Methyl)Benzonitrile (74)",N#CC1=CC=C(CN2N=CC=C2C3=CC(Cl)=C4N=NN(C5=CC6=C(C=C5)C=NN6)C4=C3)C=C1,,,,450.88,4.32,101,1,5,4,4-({5-[4-C.jpg
+I006,CD73,"4-({5-[4-Fluoro-1-(2H-Indazol-6-Yl)-1H-1,2,3-Benzotriazol-6-Yl]-1H-Pyrazol-1-Yl}Methyl)Benzonitrile (73)",N#CC1=CC=C(CN2N=CC=C2C3=CC(F)=C4N=NN(C5=CC6=C(C=C5)C=NN6)C4=C3)C=C1,,,,434.43,3.79,101,1,6,4,4-({5-[4-F.jpg
+I007,,4-Methylumbelliferone (4Mu),O=C1C=C(C)C2=CC=C(O)C=C2O1,,,Hyaluronic Acid Biosynthesis Inhibitor,176.17,0.44,50.44,1,3,0,4-Methylum.jpg
+I008,CD73,4A,O[C@@H]1[C@@H](COCP(O)(O)=O)O[C@@H](N2N=CC3=C2N=C(Cl)N=C3NC4CCCC4)[C@@H]1O,,,Methylenephosphonic Acid Cd73 Inhibitors Via A Structure-Based Design,463.81,-0.62,181.89,5,10,7,4A.jpg
+I009,CD13,4Q,O=C(N[C@H](C(NO)=O)CC(C)C)NCC1=CC=CC2=C1C=CC=C2,,,Small Molecule,329.4,2.7,90.5,,,,4Q.jpg
+I010,CD115,5-Cyano-Furanylation-2-Carboxylic Acid [5-Hydroxymethyl-2-(4-Methyl-Piperidin-1-Yl)-Phenyl]-Amide,CC1CCN(CC1)C1=CC=C(CO)C=C1NC(=O)C1=CC=C(O1)C#N,,Benzene And Substituted Derivatives,Small Molecule,339.4,2.7,89.5,2,5,4,5-Cyano-Fu.jpg
+I011,CD38,78C,C1CC1COC(=O)N2[C@@H](CC2=O)C3=CC=CC=C3,,,,259.3,,,,,,78C.jpg
+I012,CD167A,7Rh (Ddr1-In-2),CCC1=C(C=C(C=C1)C(=O)NC2=CC(=CC(=C2)C(F)(F)F)CN3CCN(CC3)C)C#CC4=CN5C(=CC=N5)N=C4,,,Small Molecule,625.51,4.51,65.77,4,8,7,7Rh_(Ddr1-.jpg
+I013,CD39,8-Bus-Adp,CCCCSC1=NC2=C(N=CN=C2N1[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)([O-])OP(=O)([O-])[O-])O)O)N.[Na+].[Na+].[Na+],,,Nucleotide-Based,581.32,,266,3,13,10,8-Bus-Adp.jpg
+I014,CD39,8-Bus-Atp,CCCCSC1=NC2=C(N=CN=C2N1[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])O)O)N.[Na+].[Na+].[Na+].[Na+],,,8-Thiobutyladenosine 5′-Triphosphate,683.28,,316,3,16,12,8-Bus-Atp.jpg
+I015,CD39,"8-Butylthio-Amp (8-Bus-Amp, Ii)",CCCCSC1=NC2=C(N=CN=C2N1[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)([O-])[O-])O)O)N.[Na+].[Na+],,,Nucleotides And Analog,479.36,,,3,10,8,8-Butylthi.jpg
+I016,CD54,A-205804,O=C(C(S1)=CC2=C1C=NC=C2SC3=CC=C(C)C=C3)N,,,"2,4-Disubstituted Thieno[2,3-C]Pyridine",300.4,3.51,109.52,1,2,3,A-205804.jpg
+I017,CD73,Ab680 (Quemliclustat),O=P(CP(O)(O)=O)(O)OC[C@@H]1[C@@H](O)[C@@H](O)[C@H](N2C(N=C(Cl)C=C3N[C@H](C4=CC=CC=C4F)C)=C3C=N2)O1,Phase 2,,"Highly Potent, Reversible And Selective Inhibitor Of Cd73",580.82,-0.72,216.11,6,12,9,Ab680_(Que.jpg
+I018,CD6,Abemaciclib,CCN1CCN(CC1)CC2=CN=C(C=C2)NC3=NC=C(C(=N3)C4=CC5=C(C(=C4)F)N=C(N5C(C)C)C)F,Approved,Benzimidazoles,Small Molecule,506.6,3.8,75,1,9,7,Abemacicli.jpg
+I019,CD36,Abt-510,CCC[C@@H](C(=O)N[C@@H]([C@@H](C)CC)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N1CCC[C@H]1C(=O)NCC)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)@H](CO)NC(=O)CNC(=O)CN(C)C(=O)C,,Peptidomimetics,Small Molecule,994.2,,,11,12,30,Abt-510.jpg
+I020,CD147,Ac-173,OC(CNCC1=CC=C(C2=CC=CC=C2)C=C1)C3=CC=CC(O)=C3,,,Small Molecule,319.4,2.8,52.5,3,3,6,Ac-173.jpg
+I021,CD183,Act‑660602,C[C@@H]1CN(CCN1C(=O)CN2C(=NC(=N2)C)C)C3=C(N=C(S3)C(F)(F)F)C4=CN=C(N=C4)C(F)(F)F,,,Small Molecule,534.5,3.61,121.17,0,14,4,Act‑660602.jpg
+I022,CD340,Afatinib,O=C(/C=C/CN(C)C)NC1=CC2=C(NC3=CC=C(F)C(Cl)=C3)N=CN=C2C=C1O[C@@H]4COCC4,,,Small-Molecule,485.9,3.6,88.6,2,8,8,Afatinib.jpg
+I023,CD49D,Ajm300,O=C([C@@H](NC(C1=C(C=CC=C1Cl)Cl)=O)CC2=CC=C(C=C2)N3C(N(C4=C(C3=O)C=C(C=C4)N(C)C)C)=O)OC,Phase 3,,,569.44,4.94,102.64,1,5,9,Ajm300.jpg
+I024,CD117,Akn-028,C1=CC2=C(C=CN2)C=C1NC3=NC(=CN=C3N)C4=CC=NC=C4,,Indoles And Derivatives,Small Molecule,302.33,2,92.5,3,5,3,Akn-028.jpg
+I025,CD75,Al10 (Nbd-L-Glutamyl-Lithocholic Acid),C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC[C@H]4[C@@]3(CC[C@H](C4)OC(=O)[C@H](CCC(=O)O)NC5=CC=C(C6=NON=C56)[N+](=O)[O-])C)C,,,,668.78,7.52,197.67,3,11,13,Al10_(Nbd-.jpg
+I026,CD246,Alectinib,CCC1=CC2=C(C=C1N3CCC(CC3)N4CCOCC4)C(C5=C(C2=O)C6=C(N5)C=C(C=C6)C#N)(C)C,,Indoles And Derivatives,Small Molecule,482.6,5.2,72.4,1,5,3,Alectinib.jpg
+I027,CD26,Alogliptin,CN1C(=O)C=C(N(C1=O)CC2=CC=CC=C2C#N)N3CCC[C@H](C3)N,Approved,Benzene And Substituted Derivatives,Small Molecule,339.4,0.6,93.7,1,5,3,Alogliptin.jpg
+I028,CD202B,Altiratinib,C1CC1C(=O)NC2=NC=CC(=C2)OC3=C(C=C(C(=C3)F)NC(=O)C4(CC4)C(=O)NC5=CC=C(C=C5)F)F,Preclinical/early clinical,,Small-Molecule,510.5,4.28,109.42,3,8,8,Altiratini.jpg
+I029,CD167B,Alw-Ii-49-7,CC1=C(C=C(C=C1)C(=O)NC2=CC=CC(=C2)C(F)(F)F)NC3=CN=CC(=C3)C(=O)N,,Member Of Benzamides.,Small Molecule,414.4,3.35,97.11,3,7,5,Alw-Ii-49-.jpg
+I030,CD183,Amg 487,CCOC1=CC=C(C=C1)N2C(=O)C3=C(N=CC=C3)N=C2[C@@H](C)N(CC4=CN=CC=C4)C(=O)CC5=CC=C(C=C5)OC(F)(F)F,Clinical trials,,Small Molecule,603.6,5.16,99.44,0,10,10,Amg_487.jpg
+I031,CD73,Ampcp,C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(CP(=O)(O)[O-])O)O)O)N.[Na+],,,"Adenosine-5′-(Α,Β-Methylene)Diphosphate (Methadp Sodium Salt)",447.21,-4.76,245.82,5,12,6,Ampcp.jpg
+I032,CD117,Amuvatinib (Mp470),C1CN(CCN1C2=NC=NC3=C2OC4=CC=CC=C43)C(=S)NCC5=CC6=C(C=C5)OCO6,,Diazinanes,Small Molecule,447.5,3.5,108,1,7,3,Amuvatinib.jpg
+I033,CD101,Anidulafungin,CCCCCOC1=CC=C(C=C1)C2=CC=C(C=C2)C3=CC=C(C=C3)C(=O)N[C@H]4C[C@H]([C@H](NC(=O)[C@@H]5[C@H]([C@H](CN5C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]6C[C@H](CN6C(=O)[C@@H](NC4=O)[C@@H](C)O)O)[C@@H]([C@H](C7=CC=C(C=C7)O)O)O)[C@@H](C)O)C)O)O)O,Approved,Echinocandins,Small Molecule,1140.2,2.3,377,14,17,14,Anidulafun.jpg
+I034,CD117,Anlotinib,CC1=CC2=C(N1)C=CC(=C2F)OC3=C4C=C(C(=CC4=NC=C3)OCC5(CC5)N)OC,Phase 3,Organooxygen Compounds,Small Molecule,407.4,3.7,82.4,2,6,6,Anlotinib.jpg
+I035,CD41,Antp266,O=S(NC(C([OH]#N)=O)CC1=CC2=CC=C(OCCN3CCNCC3)C=C2C=C1)(C4=CC=C(OC)C=C4)=O,,,Small Molecule,527.61,3.05,149.37,3,10,11,Antp266.jpg
+I036,CD38,Apigenin,C1=CC(=CC=C1)C2=CC(=O)C3=C(C=C(C=C3C2)O)O,Clinical,Flavonoids,Natural Compound,270.24,3.2,57.5,3,5,1,Apigenin.jpg
+I037,CD195,Apl (Aplaviroc),CCCCN1C(=O)[C@H](NC(=O)C12CCN(CC2)CC3=CC=C(C=C3)OC4=CC=C(C=C4)C(=O)O)[C@@H](C5CCCCC5)O.Cl,,,Small-Molecule,614.2,3.92,119.41,4,7,10,Apl_(Aplav.jpg
+I038,CD39,"Arl67156 (6-N,N-Diethyl-D-Β,Γ-Dibromomethylene Atp)",CCN(CC)C1=NC=NC2=C1N=CN2[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(C(P(=O)(O)O)(Br)Br)O)O)O,,,Nucleotides And Analog,719.11,-2.7,247,6,15,11,Arl67156_(.jpg
+I039,CD115,Arry382,CN1CCN(CCOC2=CC3=NC=C([N]3C=C2)C(=O)NC4=C5C(=CC=C4)[N](CC6=CC=CC(=N6)C)N=C5C7CC7)CC1,Phase 1,,Small Molecule,564.7,3.9,92.8,,7,9,Arry382.jpg
+I040,CD36,Atorvastatin,CC(C)C1=C(C(=C(N1CC[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4,,Pyrroles,Small Molecule,558.6,5,112,4,6,12,Atorvastat.jpg
+I041,CD88,Avacopan (Ccx168),O=C([C@@H]1[C@H](C2=CC=C(NC3CCCC3)C=C2)N(C(C4=C(C)C=CC=C4F)=O)CCC1)NC5=CC=C(C)C(C(F)(F)F)=C5,Approved,,,581.64,7.21,61.44,2,6,9,Avacopan_(.jpg
+I042,CD117,Avapritinib,C[C@](C1=CC=C(C=C1)F)(C2=CN=C(N=C2)N3CCN(CC3)C4=NC=NN5C4=CC(=C5)C6=CN(N=C6)C)N,Approved,,Small Molecule,498.6,1.9,106,1,9,5,Avapritini.jpg
+I043,CD117,Axitinib,CNC(=O)C1=CC=CC=C1SC2=CC3=C(C=C2)C(=NN3)/C=C/C4=CC=CC=N4,,Thioethers,Small Molecule,386.5,4.2,96,2,4,5,Axitinib.jpg
+I044,CD117,Azacitidine,C1=NC(=NC(=O)N1[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O)N,Approved,Organooxygen Compounds,Small Molecule,244.2,-2.2,141,4,5,2,Azacitidin.jpg
+I045,CD182,Azd-5069,C[C@H]([C@H](CO)O)OC1=NC(=NC(=C1)NS(=O)(=O)N2CCC2)SCC3=C(C(=CC=C3)F)F,Clinical trials,,Small Molecule,476.5,1.52,158.56,3,12,10,Azd-5069.jpg
+I046,CD194,Azd2098,COC1=NC=CN=C1NS(=O)(=O)C2=C(C(=CC=C2)Cl)Cl,,Heterocyclic Small,Small-Molecule,334.2,2.64,89.56,1,6,4,Azd2098.jpg
+I047,CD117,Azd2932,CC(C)N1C=C(C=N1)NC(=O)CC2=CC=C(C=C2)OC3=NC=NC4=CC(=C(C=C43)OC)OC,,,Small Molecule,447.5,3.1,100,1,7,8,Azd2932.jpg
+I048,CD117,Azd3229,CC(C)C1=CN(N=N1)CC(=O)NC2=CC=C(C=C2)NC3=NC=NC4=C3C(=CC(=C4)OCCOC)F,,,Small Molecule,479.5,3.3,116,2,9,10,Azd3229.jpg
+I049,,Azelnidipine,O=C(C1=C(N)NC(C)=C(C(OC(C)C)=O)C1C2=CC=CC([N+]([O-])=O)=C2)OC3CN(C(C4=CC=CC=C4)C5=CC=CC=C5)C3,,,Dihydropyridine,582.65,5.18,139.71,2,7,11,Azelnidipi.jpg
+I050,CD120A,Balinatunfib (Sar441566),FC(F)OC1=C(C(C2=O)=CC=C1)[C@](C[C@@]3([H])N2C)([H])N4C3=NC5=CC=C(C6=CN=C(C7(CCC7)N)N=C6)C=C45,Phase 1,,Small Molecule,502.5,2.7,99.2,2,8,4,Balinatunf.jpg
+I051,,Bazedoxifene,CC1=C(N(C2=C1C=C(C=C2)O)CC3=CC=C(C=C3)OCCN4CCCCCC4)C5=CC=C(C=C5)O,,Indoles And Derivatives,Small Molecule,470.6,6.1,57.9,2,4,7,Bazedoxife.jpg
+I052,CD13,Bc-02,CC(C)C[C@@H](C(NCC(OCN1C(NC(C(F)=C1)=O)=O)=O)=O)NC([C@@H](O)[C@H](N)CC2=CC=CC=C2)=O,,,Small Molecule,507.5,0.4,180,,,,Bc-02.jpg
+I053,CD13,Beastatin,OC([C@H](CC(C)C)NC([C@@H](O)[C@H](N)CC1=CC=CC=C1)=O)=O,Approved,,Small Molecule,308.37,-1,113,4,7,10,Beastatin.jpg
+I054,CD51,Bexotegrast,OC([C@H](CCN(CCOC)CCCCC(N1)=CC=C2C1=NCCC2)NC3=NC=NC4=C3C=CC=C4)=O,,,Small Molecule Inhibitor,492.61,0.73,115.73,3,7,14,Bexotegras.jpg
+I055,CD117,Bezuclastinib,CC1=C(NN=C1C(=O)NC2=CN=C3C(=C2)C=C(N3)C4=CC=CC=C4)C,Phase 2,,Small Molecule,331.4,3.2,86.5,3,3,3,Bezuclasti.jpg
+I056,CD62E,Bimosiamose,OC[C@H]([C@@H](O)[C@H](O)[C@@H]1O)O[C@@H]1OC(C=C2)=C(C3=CC(CC(O)=O)=CC=C3)C=C2CCCCCCC(C=C4)=CC(C5=CC(CC(O)=O)=CC=C5)=C4O[C@H]6O[C@@H]([C@@H](O)[C@H](O)[C@@H]6O)CO,Phase 2,,Synthetic Small Molecule;Synthetic Small Molecule;Synthetic Small Molecule,862.91,4.2,273,10,16,19,Bimosiamos.jpg
+I057,CD29,Bio-1211,CC1=CC=CC=C1NC(=O)NC2=CC=C(C=C2)CC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](C(C)C)C(=O)N3CCC[C@H]3C(=O)O,Phase 2 (discontinued),,Small Molecule,708.8,3,223,7,9,16,Bio-1211.jpg
+I058,CD154,Bio8898,O=C(O)[C@@H](NC(C1=NC(C(N2[C@H](CN3CCCC3)CCC2)=O)=CC(C4=CC(C(NCC5=CC(C6=CC=CC=C6)=CC=C5)=O)=NC(C(N7[C@H](CN8CCCC8)CCC7)=O)=C4)=C1)=O)C9CCCCC9,,Synthetic Organic Molecules,Synthetic Organic Molecule;Small Molecule,903.08,5.22,168.38,3,10,19,Bio8898.jpg
+I059,CD11A,Birt377,C[C@]1(C(=O)N(C(=O)N1C)C2=CC(=CC(=C2)Cl)Cl)CC3=CC=C(C=C3)Br,,,Small Molecule,442.1,5,40.6,0,2,3,Birt377.jpg
+I060,CD156A,Bk-1361,CC(C)C[C@H]1C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N1)CCCN=C(N)N)CCCCN)CC(=O)O)CCCCN)CO,,,Synthetic Small Molecule,727.9,-5.52,348.57,12,12,17,Bk-1361.jpg
+I061,CD274,Bms-1166,CC1=C(C=CC=C1C2=CC3=C(C=C2)OCCO3)COC4=C(C=C(C(=C4)OCC5=CC(=CC=C5)C#N)CN6C[C@@H](C[C@@H]6C(=O)O)O)Cl,,M-Terphenyl Derivative,Small Molecule,641.1,3.6,121,2,9,10,Bms-1166.jpg
+I062,CD274,Bms-200,O=C(O)C[C@H](O)CNCC1=CC(F)=C(OCC2=CC=CC(C3=CC=C(OCCO4)C4=C3)=C2C)C=C1F,Research molecule,M-Terphenyl Derivative,Small Molecule,499.5,1.3,97.3,3,9,10,Bms-200.jpg
+I063,CD192,Bms-741672,CC(C)N(C)[C@@H]1CC[C@@H]([C@@H](C1)NS(=O)(=O)C)N2CC[C@@H](C2=O)NC3=NC=NC4=C3C=C(C=C4)C(F)(F)F,Clinical trials,Pyridine-Based Antagonist,Small-Molecule,542.6,3.42,115.91,2,11,7,Bms-741672.jpg
+I064,CD274,Bms-8,CC1=C(C=CC=C1C2=CC=CC=C2)COC3=CC=C(C=C3Br)CN4CCCCC4C(O)=O,,M-Terphenyl Derivative,Small Molecule,494.4,4.1,49.8,1,4,7,Bms-8.jpg
+I065,CD246,Brigatinib,CN1CCN(CC1)C2CCN(CC2)C3=CC(=C(C=C3)NC4=NC=C(C(=N4)NC5=CC=CC=C5P(=O)(C)C)Cl)OC,,Piperidines,Small Molecule,584.1,4.6,85.9,2,9,8,Brigatinib.jpg
+I066,CD31,Bt2,O=C(OCC)NC1=CC(C2O(CC)C3=CC=CC=C3CNC2=C1)=O,,Dibenzoxazepinone,Small Molecule,326.35,,,,,,Bt2.jpg
+I067,CD191,Bx471,C[C@@H]1CN(CCN1C(=O)COC2=C(C=C(C=C2)Cl)NC(=O)N)CC3=CC=C(C=C3)F,,Pyrrolidine Derivative,Small-Molecule,434.9,2.49,87.9,2,5,6,Bx471.jpg
+I068,CD274,Ca-170,C[C@H]([C@@H](C(=O)O)NC(=O)N[C@@H](CC(=O)N)C1=NC(=NO1)[C@H](CO)N)O,,,Small Molecule,360.32,-6.7,227,7,10,9,Ca-170.jpg
+I069,CD117,Cabozantinib,COC1=CC2=C(C=CN=C2C=C1OC)OC3=CC=C(C=C3)NC(=O)C4(CC4)C(=O)NC5=CC=C(C=C5)F,,Organooxygen Compounds,Small Molecule,501.5,5.4,98.8,2,7,8,Cabozantin.jpg
+I070,CD10,Candoxatril,COCCOC[C@H](CC1(CCCC1)C(=O)NC2CCC(CC2)C(=O)O)C(=O)OC3=CC4=C(CCC4)C=C3,,Indanes,Small Molecule;Small Molecule,515.6,4,111,2,7,13,Candoxatri.jpg
+I071,CD101,Caspofungin,[H][C@@]12C[C@@H](O)CN1C(=O)[C@@H](NC(=O)[C@]([H])(C[C@@H](O)[C@@H](NCCN)NC(=O)[C@@H]1[C@@H](O)CCN1C(=O)[C@@H](NC(=O)[C@@H](NC2=O)[C@H](O)[C@@H](O)C1=CC=C(O)C=C1)[C@H](O)CCN)NC(=O)CCCCCCCC[C@@H](C)C[C@@H](C)CC)[C@@H](C)O,Approved,Echinocandins,Small Molecule,1093.3,0.3,112,16,18,23,Caspofungi.jpg
+I072,CD62P,Castanospermine,O[C@@H]1[C@@H](O)[C@H](O)[C@]([C@@H](O)CC2)([H])N2C1,,,Α-Glycosidase Inhibitor,189.21,-2.24,84.16,4,5,0,Castanospe.jpg
+I073,CD73,Cc-5,N#CC1=CC=CC(COC2=CC(OCC3=C(C(C4=CC=CC=C4)=CC=C3)C)=C(C=C2CN5C(CCCC5)C(N6CCN(CC6)C7=NN=C(C=C7)C8=CNC(NC8=O)=O)=O)Cl)=C1,,,Pd-L1/Cd73 Inhibitor,837.36,6.06,160.54,2,9,13,Cc-5.jpg
+I074,CD194,Ccr4 Antagonist 2,C[C@@H]1CC(=CC[C@@H]1N2CCC[C@H]2CO)C3=CN=C4C(=NN(C4=N3)[C@H](C)C5=C(C=C(C=C5)Cl)Cl)C#N,,Piperazine‑Pyrimidine,Small-Molecule,511.4,4.59,90.86,1,6,5,Ccr4_Antag.jpg
+I075,CD194,Ccr4 Antagonist 4,C1CCN[C@H](C1)C(=O)N2CCN(CC2)C3=NC4=C(C=CC=N4)C(=N3)NCC5=C(C=C(C=C5)Cl)Cl,,Piperazine‑Pyrimidine,Small-Molecule,500.4,4.08,86.28,2,7,5,Ccr4_Antag.jpg
+I076,CD194,Ccr4‑351,C[C@H](C1=C(C=C(C=C1)Cl)Cl)N2C3=NC(=CN=C3C(=N2)C#N)N4CC(C4)[C@H]5CCCN(C5)CCO,,Small-Molecule Antagonist,Small-Molecule,500.4,3.74,94.1,1,7,6,Ccr4‑351.jpg
+I077,CD196,Ccr6 Antagonist 1,CC1=C(OC2=CC=CC=C12)C(=O)NC3=CC=C(C=C3)C(F)(F)F,,,,319.28,4.74,42.24,1,5,2,Ccr6_Antag.jpg
+I078,CD196,Ccr6 Inhibitor 1,C1CC(CCC1NC2=NC=C(C=C2)C(F)(F)F)S(=O)(=O)C3=CC=C(C=C3)C4=CC(=NC=C4)C(=O)N,,Pyridyl Sulfone Derivative,,504.5,4.09,123.42,2,9,6,Ccr6_Inhib.jpg
+I079,CD197,Ccr7 Antagonist 1,CCCCCCSC1=NC2=NNN=C2C(=N1)N[C@H](C)CO,,Piperazine-Based Dual Antagonist,Small-Molecule,310.42,2.88,124.91,3,7,9,Ccr7_Antag.jpg
+I080,CD198,Ccr8 Antagonist 1 (Compound 15),CCOC(=O)N1CCC(CC1)NS(=O)(=O)C2=CC=C(C3=CC=CC=C32)NC(=O)C4=CC=CC=C4C,,Proprietary Small Molecule,Small-Molecule,495.6,4.16,113.19,2,6,7,Ccr8_Antag.jpg
+I081,CD191,Ccx354,COC1=C(C=CC(=C1)N2CCN(CC2)C(=O)CN3C4=C(C=CC=N4)C(=N3)C5=NC=CN5)Cl,,Non-Peptide Antagonis,Small-Molecule,451.9,2.49,92.17,1,6,5,Ccx354.jpg
+I082,CD73,Cd73-In-17,ClC(C=N1)=CC2=C1N=NN2C3=CC=C4C(COC(C(O)=O)(C(O)=O)CC5=CC=CC=C5)=NNC4=C3,,,Methylenephosphonic Acid Cd73 Inhibitor,492.87,3.15,156.11,3,9,8,Cd73-In-17.jpg
+I083,CD73,Cd73-In-4,ClC1=NC(N([C@@H]([C@H](O)[C@@H]2O)O[C@@H]2COCP(O)(O)=O)N=C3)=C3C(NC4CCCC4)=N1,,,Methylenephosphonic Acid Cd73 Inhibitor,463.81,-0.62,181.89,5,10,7,Cd73-In-4.jpg
+I084,CD80,Cd80-In-3,FC1=C(NC=C2C3=NN(C4=CC=C(C(O)=O)C=C4)C2=O)C3=CC=C1,,,Inhibits Cd80/Cd28 Interaction,323.28,2.46,87.98,2,5,2,Cd80-In-3.jpg
+I085,CD117,Cediranib,CC1=CC2=C(N1)C=CC(=C2F)OC3=NC=NC4=CC(=C(C=C43)OC)OCCCN5CCCC5,,Organooxygen Compounds;Organooxygen Compounds,Small Molecule;Small Molecule,450.5,4.9,72.5,1,7,8,Cediranib.jpg
+I086,CD195,Cenicriviroc (Tbr‑652 / Cvc),CCCCOCCOC1=CC=C(C=C1)C2=CC/3=C(C=C2)N(CCC/C(=C3)/C(=O)NC4=CC=C(C=C4)[S@@](=O)CC5=CN=CN5CCC)CC(C)C,Clinical trials,Isopropyl Benzamide Derivative,Small-Molecule,,7.48,104.9,1,7,17,Cenicrivir.jpg
+I087,CD115,Cenisertib,[H][C@@]12C[C@@]([H])(C=C1)[C@@H]([C@@H](2NC1=C(F)C=NC(NC2=CC=C(N3CCN(C)CC3)C(C)=C2)=N1)C(N)=O,,,Small Molecule,451.5,3.2,99.4,3,8,6,Cenisertib.jpg
+I088,CD202B,Cep‑11981,CC(C)CN1C2=C(C=C(C=C2)NC3=NC=CC=N3)C4=C1C5=C(C6=CN(N=C6CC5)C)C7=C4CNC7=O,,,Small-Molecule,477.6,3.88,89.66,2,5,4,Cep‑11981.jpg
+I089,CD1D,Ceramide Ng,CCCCCCCCCCCCCCCCCC(=O)N[C@@H](CO)[C@H](O)CCCCCCCCCCCCCCC,,Sphingolipids,Small Molecule,568,14.5,69.6,3,3,33,Ceramide_N.jpg
+I090,CD246,Ceritinib,CC1=CC(=C(C=C1C2CCNCC2)OC(C)C)NC3=NC=C(C(=N3)NC4=CC=CC=C4S(=O)(=O)C(C)C)Cl,Approved,Piperidines,"2,6-Diamino-5-Chloropyrimidine;Small Molecule",558.14,6.4,114,3,6,9,Ceritinib.jpg
+I091,CD25,Chelerythrine,C[N+]1=C2C(=C3C=CC(=C(C3=C1)OC)OC)C=CC4=CC5=C(C=C42)OCO5,,,Natural Compound,348.4,4.6,40.8,0,4,2,Chelerythr.jpg
+I092,CD4,Chloroquine,CCN(CC)CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl,Approved;Investigational;Vet_approved,,Small Molecule,319.9,4.6,28.2,1,3,8,Chloroquin.jpg
+I093,CD156C,Cid 3117694,CC1=C(C=C(C=C1)NC(=O)C(=O)NNC(=O)C2=CC(=CC=C2)OC)Cl,,,Non-Zinc-Binding Exosite Inhibitor,,3.49,96.53,3,4,3,Cid_311769.jpg
+I094,CD51,Cilengitide,CC(C)[C@H]1C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](C(=O)N1C)CC2=CC=CC=C2)CC(=O)O)CCCN=C(N)N,Phase 3 (terminated),,Cyclic Rgd Pentapeptide,588.66,-1,238.41,8,8,10,Cilengitid.jpg
+I095,CD213A2,Claramine,C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2C[C@H](C4[C@@]3(CC[C@@H](C4)O)C)NCCCNCCCCNCCCN)C,,,Small Molecule,589,8.5,82.3,3,5,18,Claramine.jpg
+I096,CD99,Clofarabine,C1=NC2=C(N=C(N=C2N1[C@H]3[C@H]([C@@H]([C@H](O3)CO)O)F)Cl)N,,,Small Molecule,,0.66,119.31,,,,Clofarabin.jpg
+I097,CD197,Cmp2105 (Ccr7 Ligand 1),CC1=C(C(=C(C=C1)NC2=NS(=O)(=O)NC2=N[C@@H](C3=CC=C(O3)C)C(C)(C)C)O)C(=O)N(C)C,,Thiadiazole Derivative,Small-Molecule,475.6,3.48,144.98,3,7,6,Cmp2105_(C.jpg
+I098,CD44,Comp 1,O=C(C1=CC=C(N)C=C1)NC2=CC=C(N=C(C3=CC=C(NC(C4=C(OC)C=CC=C4)=O)C=C3)S5)C5=C2,,,Ultrahigh-Throughput Screening (Uhts),494.56,5,134.58,3,4,8,Comp_1.jpg
+I099,CD44,Comp 2,COC(C=CC=C1)=C1C(NC(C=C2)=CC=C2C3=NC4=CC=CC=C4N3)=O,,,Ultrahigh-Throughput Screening (Uhts),343.38,4.05,67.01,2,3,5,Comp_2.jpg
+I100,CD44,"Comp 5A (2-((4-Methyl-1H-Imidazol-5-Yl)Methyl)-1,2,3,4-Tetrahydroisoquinolin-8-Amine)",NC1=CC=CC2=C1CN(CC3=C(C)N=CN3)CC2,,,Nonglycosidic Inhibitors Of The Cd44−Ha Interaction.,242.32,1.18,57.94,2,2,2,Comp_5A_(2.jpg
+I101,CD80,Compound 1,ClC(C=C1)=CC=C1N(N2)C(C3=C2C(C=NN4C)=C4N=C3C5=CC=CC(C(F)(F)F)=C5)=O,,,Small Molecules,443.81,4.98,68.5,1,6,3,Compound_1.jpg
+I102,CD85D,Compound 104,ClC1=CC=C(C(N=C(N2CCN(C3=CC=CC=N3)CC2)N4)=NC4=O)C=C1,Approved,,"Small Molecule (Phenyl-1,3,5-Triazine Derivative)",368.82,2.48,78.01,1,4,3,Compound_1.jpg
+I103,CD73,Compound 12F,FC1=CC(Br)=CC2=C1N=NN2C3=CC(NN=C4COC([HO2C])([H])CC5=CC=CC=C5)=C4C=C3.O=C=O,,,Malonic Acid Non-Nucleoside Inhibitors,,,,,,,Compound_1.jpg
+I104,CD80,Compound 2,O=C1OC2=C(C=C([N]([O-])=O)C=C2)N(C(C)=O)C3=C1C=NC(C4=CC=CC=C4)=N3,,,Small Molecules,376.32,1.97,124.88,0,7,3,Compound_2.jpg
+I105,CD156B,Compound 20,O=C(N1)C(N2CCN(S(C)(=O)=O)CC2)(CNC(C3=CC=C(OCC4=C(C=CC=C5)C5=NC(C)=C4)C=C3)=O)C(NC1=O)=O,,Non- Hydroxamate,,594.64,1.55,175.49,,,,Compound_2.jpg
+I106,CD45,Compound 211 (2-[(4-Acetylphenyl)Amino]-3-Chloronaphthoquinone),O=C1C(NC2=CC=C(C(C)=O)C=C2)=C(Cl)C(C3=C1C=CC=C3)=O,,,Small Molecule,325.75,3.9,63.24,1,3,3,Compound_2.jpg
+I107,CD156B,Compound 2B,O=S(C1=CC=CC=C1)(NC2=NC3=CC=CC=C3N=C2NCC4=CC=CO4)=O,,,Small Molecule;Small Molecule,380.42,2.98,105.5,,,,Compound_2.jpg
+I108,CD54,Compound 3,ClC1=C(C(N[C@H](C(O)=O)CC(N)=O)=O)C=CC(C(NCC2=CC=CC(O)=C2)=O)=C1,,,Small-Molecule Antagonist,,0.72,158.82,,,,Compound_3.jpg
+I109,CD39,Compound 338,O=C(NC1=CC=C(F)C(C(NC)=O)=C1C2=CC=C(OC3=CC=CC=C3)N=C2)C4=CC5=CC=CC=C5N4C,,,Synthetic Molecule By Dna-Encoded Library (Del) Technology,494.52,,,2,5,8,Compound_3.jpg
+I110,CD87,Compound 37,C1CCNC(C1)C(C2=CC(=NC(=C2)C(F)(F)F)C3=CC=C(C=C3)C(F)(F)F)O,,,,404.35,3.95,45.15,2,9,5,Compound_3.jpg
+I111,CD217,Compound 4,O=C(NC#C)[C@@H](NC(CC1(CCCC1)CC(NC2=CC(S(=O)(F)=O)=CC=C2)=O)=O)CC3=CC=C(NC([C@@H](NC(C4=CC=NN4C)=O)CC5=CC=CC=C5F)=O)C=C3,,Cyclopentyl,Covalent Binder,,,,,,,Compound_4.jpg
+I112,CD87,Compound 4 (Ipr-803),O=C(O)C1=CC=CC(NC2=C(C3=C4ON=C3C(N5CCCCCC5)=C2)C(C6=C4C=CC=C6)=O)=C1,,,Small Molecule,453.49,5.83,95.67,2,5,4,Compound_4.jpg
+I113,CD39,Compound 49,NC1=C(S(=O)(O[Na])=O)C=C(NC2=CC(C=CC=C3)=C3C=C2)C4=C1C(C5=CC=CC=C5C4=O)=O,,,Anthraquinone Inhibitors,466.44,,,2,5,4,Compound_4.jpg
+I114,CD44,"Compound 5 (2-(3,4,5-Trimethoxybenzyl)-1,2,3,4-Tetrahydroisoquinolin-5-Ol)",OC1=CC=CC2=C1CCN(CC3=CC(OC)=C(OC)C(OC)=C3)C2,,,Ha-Cd44 Interaction Inhibitors,329.39,2.84,51.16,1,5,5,Compound_5.jpg
+I115,CD44,"Compound 6 (5-Bromo-2-(3,4,5-Trimethoxybenzyl)-1,2,3,4-Tetrahydroisoquinoline)",COC1=CC(CN2CC3=C(C(Br)=CC=C3)CC2)=CC(OC)=C1OC,,,Ha-Cd44 Interaction Inhibitor 1,392.29,3.89,30.93,0,4,5,Compound_6.jpg
+I116,CD80,Compound 6_Jbs_2007,[H]N1C=C2C(C3=C1C([H])=CC([H])=C3)=NN(C4=CC=C(C(O)=O)C=C4)C2=O,,,Screening Small Molecule,305.29,2.36,87.98,2,4,2,Compound_6.jpg
+I117,CD87,Compound 6_Mct_2013,CC1=CC(=C(C=C1O)C2=C(C=C(C(=C2)O)C)O)O,,,Small Molecule,246.26,2.86,80.92,4,4,1,Compound_6.jpg
+I118,CD87,Compound 7,OC1=C(C(C2=CC=C(C3=CC=CC(Cl)=C3)C=C2)=O)C(C4=CC=C(C5=CC(F)=CC=C5)C=C4)N(C6=CC=CC(C7=C(C)C=CC(Br)=C7)=C6)C1=O,,Pyrrolone-Based,Small Molecule,729.03,11.21,57.61,1,4,7,Compound_7.jpg
+I119,CD186,Compound 81,COC1=CC(=CC(=C1OC)OC)C(=O)NC2C[C@H]3CCC[C@@H](C2)N3CC(=O)NC4=CC=CC=C4Cl,,Aryl Sulfonamide,Small-Molecule,,4.21,89.13,2,6,8,Compound_8.jpg
+I120,CD80,Compound 9,[H]N1C=C2C(C3=C1C(F)=CC([H])=C3)=NN(C4=CC=C(C(O)=O)C=C4)C2=O,,,,323.28,2.46,87.98,2,5,2,Compound_9.jpg
+I121,CD209,Compound V*,O=C(C1=CC=C2C(NC(C(CCCC3=CC=C(S(=O)(N)=O)C=C3)N2)=O)=C1)N4CCN(C5=CC=NC=C5)CC4,,Quinoxalinone,Small Molecule,534.64,2.1,146,3,8,7,Compound_V.jpg
+I122,CD197,Cosalane (Nsc 658586),C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC[C@@H]4[C@@]3(CC[C@@H](C4)CCC=C(C5=CC(=C(C(=C5)Cl)O)C(=O)O)C6=CC(=C(C(=C6)Cl)O)C(=O)O)C)C,,Polycyclic Ccr7/Cxcr2 Dual Antagonist,Small-Molecule,767.9,16.52,115.06,4,6,12,Cosalane_(.jpg
+I123,CD191,"Cp-481,715",CC(C)(CC[C@H](C[C@@H]([C@H](CC1=CC(=CC=C1)F)NC(=O)C2=NC3=CC=CC=C3N=C2)O)C(=O)N)O,,Aminopiperidine,Small-Molecule,482.5,2.21,138.43,4,7,11,"Cp-481,715.jpg"
+I124,CD135,Crenolanib,CC1(COC1)COC2=CC3=C(C=C2)N(C=N3)C4=NC5=C(C=CC=C5N6CCC(CC6)N)C=C4,Phase 3,Quinolines And Derivatives,Small Molecule,443.5,3.7,78.4,1,6,5,Crenolanib.jpg
+I125,CD246,Crizotinib,C[C@H](C1=C(C=CC(=C1Cl)F)Cl)OC2=C(N=CC(=C2)C3=CN(N=C3)C4CCNCC4)N,,Pyridines And Derivatives,Small Molecule,450.3,3.7,78,2,6,5,Crizotinib.jpg
+I126,CD40,Crocein Scarlet 7B (Cs7B),CC1=C(C=CC(=C1)N=NC2=C(C=C(C=C2)S(=O)(=O)[O-])C)N=NC3=C(C=CC4=C3C(=CC=C4)S(=O)(=O)[O-])O.[Na+].[Na+],,,Acid Red 71 (Organic Dye),584.53,4.59,201,1,11,6,Crocein_Sc.jpg
+I127,CD40,Crocein Scarlet Moo (Csmo),C1=CC=C(C=C1)N=NC2=CC=C(C=C2)N=NC3=C(C=CC4=CC(=CC(=C43)S(=O)(=O)[O-])S(=O)(=O)[O-])O.[Na+].[Na+],,,Brilliant Crocein (Organic Dye),556.48,3.86,200.83,1,11,6,Crocein_Sc.jpg
+I128,CD183,Cxcr3 Antagonist 1,CCNC(=O)N1CCCN(CC1)C2=C(C=C(C=C2)C(=O)NCCC3=C(C=C(C=C3)Cl)Cl)NC(=O)C4=CC(=CC=C4)Cl,,Selective And Non-Cytotoxic Cxcr3 Antagonist,Small Molecule,617,5.82,93.78,3,4,8,Cxcr3_Anta.jpg
+I129,CD184,Cxcr4-In-1,CC1=NC(=CC(=N1)N2CCN(CC2)C)[C@H]3CCCN3[C@H]4CCCC5=C4N=CC=C5,,,,392.5,2.5,48.4,0,6,3,Cxcr4-In-1.jpg
+I130,CD106,Cyclosporine,CC[C@H]1C(=O)N(CC(=O)N([C@H](C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N1)[C@@H]([C@H](C)C/C=C/C)O)C)C(C)C)C)CC(C)C)C)CC(C)C)C)C)C)CC(C)C)C)C(C)C)CC(C)C)C)C,,Peptidomimetics;Peptidomimetics,Small Molecule;Peptidomimetics,1202.6,7.5,279,5,12,15,Cyclospori.jpg
+I131,CD137,Cyclotriazadisulfonamide (Cada),CC1=CC=C(C=C1)S(=O)(=O)N2CCCN(CCCN(CC(=C)C2)S(=O)(=O)C3=CC=C(C=C3)C)CC4=CC=CC=C4,,,Small Molecule,581.8,4.7,94.8,0,7,6,Cyclotriaz.jpg
+I132,CD194,C‑021 (Dihydrochloride),COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCC(CC3)N4CCCCC4)NC5CCCCCC5)OC.Cl.Cl,,Small-Molecule Inhibitor,Small-Molecule,540.6,7.65,62.75,3,7,6,C‑021_(Dih.jpg
+I133,CD182,Danirixin (Gsk1325756),CC1=C(C=CC=C1F)NC(=O)NC2=C(C(=C(C=C2)Cl)S(=O)(=O)[C@H]3CCCNC3)O,Clinical trials,,Small Molecule,441.9,3.14,115.91,4,6,4,Danirixin.jpg
+I134,CD117,Dasatinib,CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO,Approved,Benzene And Substituted Derivatives;Aminopyrimidine,Small-Molecule Tyrosine Kinase Inhibitor;Small Molecule;Small Molecule,488.01,3.6,135,3,6,8,Dasatinib.jpg
+I135,CD167A,Ddr1-In-8,O=C(NCC1=CN(CC(N2CCN(CC2)C)=O)C3=C1C=C(F)C=C3)NC4=CC=C(C=C4F)F,,,Small Molecule,491.5,2.24,69.61,2,7,5,Ddr1-In-8.jpg
+I136,CD331,Derazantinib,COCCNCCC1=CC(=CC=C1)NC2=NC=C3C[C@H](C4=CC=CC=C4C3=N2)C5=CC=CC=C5F,Phase II,,Small Molecule;Small Molecule,468.6,5.3,59.1,2,6,9,Derazantin.jpg
+I137,CD106,Dexamethasone,C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CO)O)C)O)F)C,,Steroids,Small Molecule,392.5,1.9,94.8,3,6,2,Dexamethas.jpg
+I138,CD40,Direct Fast Red B (Dfrb),C1=CC(=CC=C1C2=CC=C(C=C2)N=NC3=C(C=CC4=CC(=CC(=C43)O)S(=O)(=O)[O-])N)N=NC5=CC(=C(C=C5)O)C(=O)[O-].[Na+].[Na+],,,Chrome Fast Red F (Organic Dye),627.53,5.78,221.63,3,11,7,Direct_Fas.jpg
+I139,CD40,Direct Red 13 (Dr13),C1=CC=C2C(=C1)C(=CC(=C2N)N=NC3=CC=C(C=C3)C4=CC=C(C=C4)N=NC5=C(C=CC6=CC(=CC(=C65)O)S(=O)(=O)[O-])N)S(=O)(=O)[O-].[Na+].[Na+],,,Direct Bordeaux (Organic Dye),712.66,5.38,253,3,11,7,Direct_Red.jpg
+I140,CD40,Direct Red 75 (Dr75),C1=CC(=C(C2=C(C=C(C=C21)S(=O)(=O)O)O)N=NC3=C(C=C(C=C3)NC(=O)NC4=CC(=C(C=C4)N=NC5=C(C=CC6=CC(=CC(=C65)O)S(=O)(=O)O)N)S(=O)(=O)O)S(=O)(=O)O)N,,,Chlorazol Fast Pink (Organic Dye),902.86,1.5,434,10,19,12,Direct_Red.jpg
+I141,CD40,Direct Red 80 (Dr80),C1=CC(=CC=C1N=NC2=CC(=C(C=C2)N=NC3=C(C=C4C=C(C=CC4=C3O)NC(=O)NC5=CC6=CC(=C(C(=C6C=C5)O)N=NC7=C(C=C(C=C7)N=NC8=CC=C(C=C8)S(=O)(=O)[O-])S(=O)(=O)[O-])S(=O)(=O)[O-])S(=O)(=O)[O-])S(=O)(=O)[O-])S(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+],,,Picrosirius Red (Organic Dye),,,574,,,,Direct_Red.jpg
+I142,,Dmup,O=C1OC2=C(C(C)=C1)C=CC(OCC([O-][Pt+4]([Cl-])([O-]C(COC3=CC(OC(C=C4C)=O)=C4C=C3)=O)([NH3])([NH3])[Cl-])=O)=C2,,,Cd47-Sirpα Axis Inhibitor,766.44,3.54,153.64,2,10,10,Dmup.jpg
+I143,CD117,Dovitinib (Tki258/Chir258),CN1CCN(CC1)C2=CC3=C(C=C2)N=C(N3)C4=C(C5=C(C=CC=C5F)NC4=O)N,Phase 3,Diazinanes;Diazinanes,Small Molecule;Small Molecule,392.4,1.6,90.3,3,6,2,Dovitinib.jpg
+I144,CD40,Dri-C21041,C1=CC2=C(C(=C1)NC(=O)C3=CC=C(C=C3)C4=CC=C(C=C4)NC(=O)C5=CC=C(C=C5)[N+](=O)[O-])C(=CC=C2)S(=O)(=O)O,,,Cd40–Cd40L Binding Inhibitors (Cell-Free Elisa Assay) Cd40 And Cd154 Interaction Inhibitor Also,567.57,5.04,166.77,3,7,9,Dri-C21041.jpg
+I145,CD40,Dri-C21045,COC(=O)C1=CC=C(C=C1)C(=O)NC2=CC=C(C=C2)C3=CC=C(C=C3)C(=O)NC4=CC=CC5=C4C(=CC=C5)S(=O)(=O)O,,,Selective Inhibitor Of The Cd40-Cd40L,580.61,5.07,147.25,3,7,10,Dri-C21045.jpg
+I146,CD40,Dri-C21095,O=C(C1=CC=C(C2=CC=C(NC(C3=CC=C(C4=CC=C(C(OC)=O)C=C4)C=C3)=O)C=C2)C=C1)NC5=C6C(C=CC=C6S(=O)(O)=O)=CC=C5,,,Cd40–Cd40L Binding Inhibitors (Cell-Free Elisa Assay),656.7,6.7,147.25,3,7,11,Dri-C21095.jpg
+I147,CD58,Dy10,OC1=CC(C2=CC(C3=C(O)C=C(O([C@H]4CO(O)C[C@H](CO([C@@H]5C[C@@H](C)[C@H](O)[C@H](O)[C@@H]5O)=O)C4)=O)C=C3O2)=O)=CC=C1O,,Natural Product,Small Molecule,593.56,-1.17,249.33,,,,Dy10.jpg
+I148,CD49B,E7820,O=S(C1=CC(C#N)=CC=C1)(NC2=C(NC=C3C#N)C3=C(C)C=C2)=O,,,Aromatic Sulfonamide Derivative,336.37,2.37,117.92,2,4,3,E7820.jpg
+I149,CD304,Eg00229,C1=CC2=NSN=C2C(=C1)S(=O)(=O)NC3=C(SC=C3)C(=O)N[C@@H](CCCN=C(N)N)C(=O)O.C(=O)(C(F)(F)F)O,,,Small Molecule,611.6,,305,6,16,10,Eg00229.jpg
+I150,CD304,Eg01377,C1COC2=C1C=C(C=C2S(=O)(=O)NC3=C(SC=C3)C(=O)N[C@@H](CCCN=C(N)N)C(=O)O)C4=CC=C(C=C4)CN,,,Small Molecule,586.7,-0.7,249,6,10,12,Eg01377.jpg
+I151,CD155,Egcg (Epigallocatechin Gallate),C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O,,Gallate Ester,Natural Product Small Molecule,458.4,1.17,197.37,8,11,4,Egcg_(Epig.jpg
+I152,CD117,Elenestinib,C[C@](C1=CC=C(C=C1)F)(C2=CN=C(N=C2)N3CCN(CC3)C4=NC=NN5C4=CC(=C5)C6=CN(N=C6)CCO)N,Phase 1,,Small Molecule,528.6,1.1,127,2,10,7,Elenestini.jpg
+I153,CD39,Ellagic Acid,C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O,Phase 2,,Natural Product,302.19,1.1,134,4,8,0,Ellagic_Ac.jpg
+I154,CD203C,Enpp3 Inhibitor,CC1=C(C=C(C=C1)C2=NN=C(C3=CC=CC=C32)NC4=CC=C(C=C4)S(=O)(=O)N)S(=O)(=O)N,,,Small Molecule,469.5,2.1,175,3,9,5,Enpp3_Inhi.jpg
+I155,CD203C,Enpp3 Inhibitor‑4T,C1=CC=C(C=C1)C(=O)NC2=CC=C(C=C2)OS(=O)(=O)C3=CC=C(C=C3)OC(F)(F)F,,,Small Molecule,437.4,5,90.1,1,8,6,Enpp3_Inhi.jpg
+I156,CD246,Entrectinib,CN1CCN(CC1)C2=CC(=C(C=C2)C(=O)NC3=NNC4=C3C=C(C=C4)CC5=CC(=CC(=C5)F)F)NC6CCOCC6,,Diazinanes,Small Molecule,560.6,5.7,85.5,3,8,7,Entrectini.jpg
+I157,CD4,Epigallocatechin,C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)O,Experimental;Investigational,,Natural Compound,306.27,0,131,6,7,1,Epigalloca.jpg
+I158,CD96,Epinastine,C1C2C3=CC=CC=C3CC4=CC=CC=C4N2C(=N1)N,,,Small Molecule,249.32,3.51,41.62,1,1,0,Epinastine.jpg
+I159,CD41,Eptifibatide,C1C[C@H]2C(=O)N[C@@H](CSSCCC(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@H](C(=O)N2C1)CC3=CNC4=CC=CC=C43)CC(=O)O)CCCCN=C(N)N)C(=O)N,Approved,,Heptapeptide,831.96,-2.45,376.99,10,10,10,Eptifibati.jpg
+I160,CD40,Erythrosine (Erb),C1=CC=C2C(=C1)C(=O)OC23C4=CC(=C(C(=C4OC5=C(C(=C(C=C35)I)O)I)I)O)I,,,"Fd&C Red No. 3, Tetraiodofluorescein (Organic Dye)",835.89,6.02,75.99,2,5,0,Erythrosin.jpg
+I161,CD117,Famitinib,CCN(CC)CCN1CCC2=C(C1=O)C(=C(N2)/C=C\3/C4=C(C=CC(=C4)F)NC3=O)C,Phase 1,Pyrrolopyridines,Small Molecule,410.5,2.5,68.4,2,4,6,Famitinib.jpg
+I162,CD75,Fcw393,O=C([C@H](CC(O)=O)NC1=CC=C([N+]([O-])=O)C2=NON=C21)N[C@@H]3CC[C@@]4(C)[C@@](CC[C@]5([H])[C@]4([H])CC[C@@]6(C)[C@@]5([H])CCC6[C@H](C)CCC(OCCOCCOCCN=[N+]=[N-])=O)([H])C3,,,Lithocholic Acid Derivative,810.94,8.08,257.68,3,15,22,Fcw393.jpg
+I163,CD49D,Firategrast,O=C(O)[C@@H](NC(C1=C(F)C=CC=C1F)=O)CC2=CC=C(C3=C(OC)C=C(COCC)C=C3OC)C=C2,Phase 2,,Orally Active And Specific Α4Β1/Α4Β7 Integrin Antagonist,499.5,4.57,94.09,2,8,12,Firategras.jpg
+I164,CD117,Flumatinib,CC1=C(C=C(C=N1)NC(=O)C2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)NC4=NC=CC(=N4)C5=CN=CC=C5,,Diazines,Small Molecule,562.6,3.4,99.2,2,11,7,Flumatinib.jpg
+I165,CD85D,Fluspirilene,O=C1NCN(C2=CC=CC=C2)C13CCN(CCCC(C4=CC=C(F)C=C4)C5=CC=C(F)C=C5)CC3,Approved,,Small Molecule,475.57,5.86,35.58,1,4,7,Fluspirile.jpg
+I166,CD136,Foretinib,COC1=CC2=C(C=CN=C2C=C1OCCCN3CCOCC3)OC4=C(C=C(C=C4)NC(=O)C5(CC5)C(=O)NC6=CC=C(C=C6)F)F,Phase 1/2,Organooxygen Compounds;Organooxygen Compounds,Small Molecule;Small Molecule,632.7,5.5,111,2,10,12,Foretinib.jpg
+I167,CD4,Fostemsavir,CC1=NN(C=N1)C2=NC=C(C3=C2N(C=C3C(=O)C(=O)N4CCN(CC4)C(=O)C5=CC=CC=C5)COP(=O)(O)O)OC,Approved;Investigational,,Small Molecule,583.5,-0.1,182,2,11,8,Fostemsavi.jpg
+I168,CD334,Futibatinib,COC1=CC(=CC(=C1)C#CC2=NN(C3=NC=NC(=C23)N)[C@H]4CCN(C4)C(=O)C=C)OC,Phase II,,Small Molecule,418.4,2,108,1,7,6,Futibatini.jpg
+I169,CD344,Fzm1,O=C(NC1=CC2=CC=CC=C2C=C1)NC3=CC(O)=CC(C4=CC=CS4)=C3,,,Small-Molecule,360.4,4.7,89.6,3,3,3,Fzm1.jpg
+I170,CD43,Galectin-1,CCC[C@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)NCCC1=C2C(=CC=C1)C3=CC=CC(=C3O2)CCC(=O)N[C@@H]([C@@H](C)CC)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(=O)N)C(=O)N[C@@H](C)C(=O)O)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CO)N,,,Lectin,1690.1,1.1,613,20,20,57,Galectin-1.jpg
+I171,CD4,Genistein,C1=CC(=CC=C1C2=COC3=CC(=CC(=C3C2=O)O)O)O,Investigational,Isoflavone,Natural Compound,270.24,2.7,87,3,5,1,Genistein.jpg
+I172,CD156C,Gi254023X,C[C@@H]([C@@H](CCCC1=CC=CC=C1)C(=O)N[C@H](C(=O)NC)C(C)(C)C)N(C=O)O,,L-Valine Derivative,Small Molecule,391.5,2.92,98.74,3,4,10,Gi254023X.jpg
+I173,CD134,Gilteritinib,CCC1=C(N=C(C(=N1)C(=O)N)NC2=CC(=C(C=C2)N3CCC(CC3)N4CCN(CC4)C)OC)NC5CCOCC5,,Piperidines;Piperidines,Small Molecule;Small Molecule,552.7,3.5,121,3,10,9,Gilteritin.jpg
+I174,CD46,Gm6001,CC(C)C[C@H](CC(=O)NO)C(=O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)NC,,,Metalloproteinase Inhibitor,388.46,0.9,123.32,5,4,12,Gm6001.jpg
+I175,CD62E,Gmi-1070 (Rivipansel),O=C([C@H]1C[C@H]([C@@H]([C@H](C1)NC(C2=CC(NC(N2)=O)=O)=O)O[C@H]3[C@H]([C@@H]([C@@H]([C@@H](O3)C)O)O)O)O[C@H]4[C@@H]([C@H]([C@H]([C@H](O4)CO)O)O[C@H](C(O)=O)CC5CCCCC5)OC(C6=CC=CC=C6)=O)NCCNC(COCCOCC(NC7=CC(S(=O)(O)=O)=CC8=C7C(S(=O)(O)=O)=CC(S(=O)(O)=O)=C8)=O)=O,,,Glycomimetic Small Molecule;Glycomimetic Small Molecule,1447.4,-2.6,592,,,,Gmi-1070_(.jpg
+I176,CD62E,Gmi-1271 (Uproleselan),CC[C@H]1C[C@H](C[C@H]([C@@H]1O[C@H]2[C@H]([C@@H]([C@@H]([C@@H](O2)C)O)O)O)O[C@H]3[C@@H]([C@H]([C@H]([C@H](O3)CO)O)O[C@@H](CC4CCCCC4)C(=O)O)NC(=O)C)C(=O)NCCNC(=O)CCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOC,Phase 2/3,,Glycomimetic Small Molecule,,-2,383,,,,Gmi-1271_(.jpg
+I177,CD220,Gsk1904529A,CCC1=CC(=C(C=C1N2CCC(CC2)N3CCN(CC3)S(=O)(=O)C)OC)NC4=NC=CC(=N4)C5=C(N=C6N5C=CC=C6)C7=CC(=C(C=C7)OC)C(=O)NC8=C(C=CC=C8F)F,,Difluorophenyl,Small Molecule,852,6.8,155,2,14,12,Gsk1904529.jpg
+I178,CD115,Gw-2580,COC1=CC=C(C=C1)COC2=C(C=C(C=C2)CC3=CN=C(N=C3N)N)OC,,,,366.4,2.6,106,2,7,7,Gw-2580.jpg
+I179,CD92,Hemicholinium-3 (Hc-3,C[N+]1(C)CC(C2=CC=C(C3=CC=C(C4(O)C[N+](C)(C)CCO4)C=C3)C=C2)(O)OCC1.[Br-].[Br-],,,,574.35,2.99,58.9,2,4,3,Hemicholin.jpg
+I180,CD44,"Hnc0014 (10-Chloro-6-(Dimethylamino)-12H-Thiochromeno[2,3-C]Quinolin-12-One)",O=C(C1=C2C(N(C)C)=NC3=CC=CC=C13)C4=C(S2)C=CC(Cl)=C4,,,Tetracyclic Heterocyclic Azathioxanthones,340.83,4.86,61.44,0,2,1,Hnc0014_(1.jpg
+I181,CD46,Hydrogen Peroxide (H₂O₂),OO,,,Reactive Oxygen Species,,3.24,40.46,,,,Hydrogen_P.jpg
+I182,CD54,Icam-1-In-1,O=C(C(S1)=CC2=C1C=NC=C2OC3=CC=C(Br)C=C3)NC,,,Potent And Selective Inhibitor Of E-Selectin And Icam-1,363.23,3.7,79.46,1,3,4,Icam-1-In-.jpg
+I183,CD117,Idrx-42,CN1C=C(C=N1)C2=CC=C(C=C2)CNC3=NC=NC(=C3)C4=CN=C5N4C=CC(=C5)OCCCN6CCCC6,Phase 1,,Small Molecule,508.6,4.3,85.4,1,7,10,Idrx-42.jpg
+I184,CD115,Ilorasertib,NC1=C2C(=C(SC=C2C2=CC=C(NC(=O)NC3=CC(F)=CC=C3)C=C2)=C(C=N1)C1=CN(CCO)N=C1,,,Small Molecule,488.5,3,146,4,7,6,Iloraserti.jpg
+I185,CD117,Imatinib,CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5,Approved,Benzene And Substituted Derivatives;Benzene And Substituted Derivatives;Benzene And Substituted Derivatives;Benzene And Substituted Derivatives;Benzamide,Small Molecule;Small Molecule;Small Molecule;Small Molecule;Small Molecule,493.6,3.5,86.3,2,7,7,Imatinib.jpg
+I186,CD198,Ipg7236,CC1=CC=CC=C1C(=O)NC2=C(C=C(C=C2)S(=O)(=O)N[C@H](C)C3CCN(CC3)C)C,Clinical candidate (first),Naphthalene-Sulfonamide Derivative,Small-Molecule,429.6,3.67,86.89,2,5,6,Ipg7236.jpg
+I187,CD334,Irpagratinib,CC1(CN(C1)C2=C3C(=CC(=N2)C4=C(C(=CC(=C4F)OC)OC)F)C=NC(=N3)N[C@@H]5COCC[C@@H]5NC(=O)C=C)OC,,,Small Molecule,570.6,2.9,120,2,12,9,Irpagratin.jpg
+I188,CD156B,Jg26,C1=CC(=CC=C1OCC2=CC(=CC(=C2)Br)Br)S(=O)(=O)N[C@H](CCCNC(=O)N)C(=O)NO,,,Small Molecule,594.3,2.08,168.23,5,7,11,Jg26.jpg
+I189,CD156A,Jnj-0966,CC1=C(SC(=N1)NC(=O)C)C2=CSC(=N2)NC3=CC=CC=C3OC,,,Small Molecule,360.5,3.44,132.62,2,7,5,Jnj-0966.jpg
+I190,CD115,Jnj-28312141,CN(C)CC(=O)N1CCC(CC1)C2=CC(=C(C=C2)NC(=O)C3=NC=C(N3)C#N)C4=CCCCC4,,,,460.6,3.1,105,2,5,6,Jnj-283121.jpg
+I191,,Jq1,O=C(C[C@H]1C2=NN=C(N2C3=C(C(C4=CC=C(C=C4)Cl)=N1)C(C)=C(S3)C)C)OC(C)(C)C,,,Bet Bromodomain Inhibitor,456.99,4.85,97.61,0,5,5,Jq1.jpg
+I192,CD98,Jx-075,NC1(C(O)=O)CC2=CC(OCC3=CC=CC4=C3C=CC=C4)=CC=C2CC1,,Tetrahydrocurcumin-Amino Acid Conjugates,Small Molecule,,1.52,72.55,,,,Jx-075.jpg
+I193,CD62P,Kf38789,COC1=CC=C(C2CC(=NCCS2)C2=C(O)C=C(C)OC2=O)C(OC)=C1,,,Small-Molecule Inhibitor,375.44,2.2,103,1,6,4,Kf38789.jpg
+I194,CD115,Ki20227,CC(CN1)C1=NC=CS1)NC(=O)NC2=C(C=C(C=C2)OC3=C4C=C(C(=CC4=NC=C3)OC)OC4)OC,,,,,,,,,,Ki20227.jpg
+I195,CD156B,Kp-457,C(CS(=O)(=O)C1=CC=C(OCC#CC)C=C1)(N(C=O)O)C2=CC=C(CNS(C)(=O)=O)C=C2,,,Small Molecule,480.56,1.21,146.84,,,,Kp-457.jpg
+I196,CD182,Ladarixin,C[C@H](C1=CC=C(C=C1)OS(=O)(=O)C(F)(F)F)C(=O)NS(=O)(=O)C,Phase I studied,,Small Molecule,375.3,2.03,123.37,1,9,5,Ladarixin.jpg
+I197,CD340,Lapatnib,CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl,,,Small-Molecule,581.1,5.1,115,2,9,11,Lapatnib.jpg
+I198,CD132,Ldn193189,C1CN(CCN1)C2=CC=C(C=C2)C3=CN4C(=C(C=N4)C5=CC=NC6=CC=CC=C56)N=C3,,,Small Molecule,406.5,3.3,58.4,1,5,3,Ldn193189.jpg
+I199,CD117,Lenvatinib,COC1=CC2=NC=CC(=C2C=C1C(=O)N)OC3=CC(=C(C=C3)NC(=O)NC4CC4)Cl,,Quinolines And Derivatives,Small Molecule,426.9,2.8,116,3,5,6,Lenvatinib.jpg
+I200,CD26,Linagliptin,CC#CCN1C2=C(N=C1N3CCC[C@H](C3)N)N(C(=O)N(C2=O)CC4=NC5=CC=CC=C5C(=N4)C)C,Approved,Imidazopyrimidines,Small Molecule,472.5,1.9,113,1,7,4,Linaglipti.jpg
+I201,CD143,Lisinopril,C1C[C@H](N(C1)C(=O)[C@H](CCCCN)N[C@@H](CCC2=CC=CC=C2)C(=O)O)C(=O)O,Approved,Carboxylic Acids And Derivatives,Small Molecule,405.5,-2.9,133,4,7,12,Lisinopril.jpg
+I202,CD75,Lith-O-Asp,C[C@@]12[C@](CC[C@]2([H])[C@H](C)CCC(O)=O)([H])[C@@]3([H])[C@]([C@@]4([C@](C[C@H](OC([C@@H](N)CC(O)=O)=O)CC4)([H])CC3)C)([H])CC1,,,Natural Compound,491.66,1.34,126.92,3,7,9,Lith-O-Asp.jpg
+I203,CD271,Lm11A-31,CC[C@H](C)[C@@H](C(=O)NCCN1CCOCC1)N,,,Small Molecule,243.35,0,67.6,2,4,6,Lm11A-31.jpg
+I204,CD126,Lmt-28,CCCCCC(=C)[C@H]([C@H](C)C(=O)N1[C@H](COC1=O)C(C)C)O,,,Small Molecule,311.4,4.3,66.8,1,4,8,Lmt-28.jpg
+I205,CD184,Ly2510924,CC(C)NCCCC[C@H]1C(=O)N[C@@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](CCC(=O)N[C@H](C(=O)N[C@@H](C(=O)N1)CC2=CC=C(C=C2)O)CC3=CC=CC=C3)C(=O)N[C@@H](CCCCNC(C)C)C(=O)N)CC4=CC5=CC=CC=C5C=C4)CCCN=C(N)N,Clinical trials,,Cyclic Peptide Antagonist,1189.4,3,385,14,13,25,Ly2510924.jpg
+I206,CD43,Ly294002,C1COCCN1C2=CC(=O)C3=C(O2)C(=CC=C3)C4=CC=CC=C4,,,Small Molecule,307.3,3.13,42.68,0,4,2,Ly294002.jpg
+I207,CD73,Ly3475070,CC(C)C1CC1C2=CC(=NN=C2C)C3=CNC(=O)NC3=O,,,,286.33,0.98,91.5,2,4,3,Ly3475070.jpg
+I208,CD217,Ly3509754,CC1=NON=C1C(=O)N[C@@H](C2CCC(CC2)(F)F)C3=CN4C(=N3)C=C(C=N4)[C@@H](COC)N5C[C@H](NC5=O)C(F)(F)F,Phase 1 halted,,Small Molecule,586.5,1.8,140,2,13,8,Ly3509754.jpg
+I209,CD13,M3,CC1=CC=CC(C)=C1CNC(N[C@H](C(NO)=O)CC(C)C)=O,,,Small Molecule,,,,,,,M3.jpg
+I210,CD195,Maraviroc (Mvc),CC1=NN=C(N1C2C[C@H]3CC[C@@H](C2)N3CC[C@@H](C4=CC=CC=C4)NC(=O)C5CCC(CC5)(F)F)C(C)C,Approved,Tetrahydroquinoline,Small-Molecule,513.7,5.15,63.05,1,6,8,Maraviroc.jpg
+I211,CD117,Masitinib (Ab1010),CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC(=CS4)C5=CN=CC=C5,,Benzene And Substituted Derivatives,Small Molecule,498.6,4.3,102,2,7,7,Masitinib.jpg
+I212,CD184,Mavorixafor (Amd‑070/Q‑070),C1C[C@@H](C2=C(C1)C=CC=N2)N(CCCCN)CC3=NC4=CC=CC=C4N3,Approved,Aminoquinoline.,Small Molecule,349.5,2.38,70.83,2,4,7,Mavorixafo.jpg
+I213,CD202B,Merestinib,CC1=CC=C(C(=O)N1C2=CC=C(C=C2)F)C(=O)NC3=CC(=C(C=C3)OC4=C(C=C5C(=C4)C=NN5C)C6=CNN=C6)F,Phase I clinical,,Small-Molecule,552.5,4.66,106.83,2,7,6,Merestinib.jpg
+I214,,Metformin,NC(NC(N(C)C)=N)=N.Cl,,,"1,1-Dimethylbiguanide) Hydrochloride",165.62,-0.26,88.99,4,2,3,Metformin.jpg
+I215,CD4,Methylprednisolone,C[C@H]1C[C@H]2[C@@H]3CC[C@@]([C@]3(C[C@@H]([C@@H]2[C@@]4(C1=CC(=O)C=C4)C)O)C)(C(=O)CO)O,Approved;Vet_approved,,Small Molecule,374.5,1.9,94.8,3,5,2,Methylpred.jpg
+I216,CD66A,Mg-T-19,OC1=C(NC(C2=NN3C(N=C(C4=CC(Br)=CS4)C=C3C(F)(F)F)=C2Br)=O)C=C(Cl)C=C1,,,Small Molecule Derived From Antibody Pharmacophores (Smabp),596.6,5.4,108,2,7,5,Mg-T-19.jpg
+I217,CD101,Micafungin,CCCCCOC1=CC=C(C=C1)C1=CC(=NO1)C1=CC=C(C=C1)C(=O)N[C@H]1C[C@@H](O)[C@@H](O)NC(=O)[C@@H]2[C@@H](O)[C@@H](C)CN2C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC1=O)[C@@H](C)O)[C@H](O)[C@@H](O)C1=CC(OS(O)(=O)=O)=C(O)C=C1)[C@H](O)CC(N)=O,Approved,Echinocandins,Small Molecule,1270.3,-1.6,519,16,24,18,Micafungin.jpg
+I218,CD117,Midostaurin,C[C@@]12[C@@H]([C@@H](C[C@@H](O1)N3C4=CC=CC=C4C5=C6C(=C7C8=CC=CC=C8N2C7=C53)CNC6=O)N(C)C(=O)C9=CC=CC=C9)OC,Approved,Indoles And Derivatives;Indoles And Derivatives,Small Molecule;Small Molecule,570.6,4.8,77.7,1,4,3,Midostauri.jpg
+I219,CD192,Mk-0812,CC(C)[C@@]1(CC[C@H](C1)N[C@H]2CCOC[C@H]2OC)C(=O)N3CCC4=C(C3)C=C(C=N4)C(F)(F)F,Clinical trials (Phase II),Pyridine Derivative,Small-Molecule,469.5,2.67,63.69,1,8,5,Mk-0812.jpg
+I220,CD199,Mln3126,CC(C)OC1=CC=C(C=C1)S(=O)(=O)NC2=C(C=C(C=C2)Cl)C(=O)C3=CC=[N+](C=C3)[O-],,,Small-Molecule,446.9,3.67,106.31,1,6,7,Mln3126.jpg
+I221,CD191,Mln3897,CC1(CN(CC[C@@]1(C2=CC=C(C=C2)Cl)O)CC/C=C/3\C4=C(COC5=C3C=C(C=C5)C(C)(C)O)N=CC=C4)C,,Benzimidazole Derivative,Small-Molecule,533.1,4.94,65.82,2,5,5,Mln3897.jpg
+I222,CD43,Molindone,CCC1=C(NC2=C1C(=O)C(CC2)CN3CCOCC3)C,Approved,,Small Molecule,276.37,1.74,45.33,1,3,3,Molindone.jpg
+I223,CD117,Motesanib,CC1(CNC2=C1C=CC(=C2)NC(=O)C3=C(N=CC=C3)NCC4=CC=NC=C4)C,,Indoles And Derivatives;Indoles And Derivatives,Small Molecule;Small Molecule,373.5,3.9,78.9,3,5,5,Motesanib.jpg
+I224,CD117,Motesanib Diphosphate,CC1(CNC2=C1C=CC(=C2)NC(=O)C3=C(N=CC=C3)NCC4=CC=NC=C4)C.OP(=O)(O)O.OP(=O)(O)O,Investigational,Indoles And Derivatives,Small Molecule,569.4,,234,9,13,5,Motesanib.jpg
+I225,CD184,Motixafortide,C1C[C@H]2C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N2C1)CCCCN)CCCCN)CCCNC(=O)N)CC3=CC=C(C=C3)O)NC(=O)[C@H](CC4=CC5=CC=CC=C5C=C4)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)C6=CC=C(C=C6)F)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N)CCCNC(=O)N)CCCNC(=N)N)CC7=CC=C(C=C7)O,Clinical trials,Heterodetic Cyclic Peptide,Peptide,2159.5,-2.9,943,34,28,53,Motixafort.jpg
+I226,CD44,Msn-Cd44 Inhibitor 2,COC1=CC=CC=C1C(=O)NC2=CC=C(C=C2)C3=NC4=CC=CC=C4N3,,,Potent Inhibitor Of Cd44-Msn Interaction,343.38,4.05,67.01,2,3,5,Msn-Cd44_I.jpg
+I227,CD184,Msx‑122 (S6617/Q‑122),C1=CN=C(N=C1)NCC2=CC=C(C=C2)CNC3=NC=CC=N3,,,Small Molecule,292.34,2.11,75.62,2,6,6,Msx‑122_(S.jpg
+I228,CD147,Myricetin,C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O,,Flavonoids,Natural Compound,318.23,1.2,148,6,8,1,Myricetin.jpg
+I229,CD126,"N-(4-Ethylphenyl)Benzo[D]Oxazole-2,5-Diamine",CCC1=CC=C(C=C1)NC2=NC3=C(O2)C=CC(=C3)N,,,Small Molecule,253.3,3.8,64.1,2,4,3,N-(4-Ethyl.jpg
+I230,CD354,Nangibotide,C[C@@H](C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC1=CC=C(C=C1)O)C(=O)NCC(=O)N[C@@H](CS)C(=O)N[C@@H](CCSC)C(=O)N)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@H](CC(C)C)N,Phase IIb,,Peptide,1342.5,-8.3,634,20,24,45,Nangibotid.jpg
+I231,CD181,Navarixin (Sch-527123),CC[C@H](C1=CC=C(O1)C)NC2=C(C(=O)C2=O)NC3=CC=CC(=C3O)C(=O)N(C)C,Clinical trials,Allosteric Gi-Site Ligand,Small Molecule;Small-Molecule,397.4,3.1,111.88,3,7,7,Navarixin.jpg
+I232,,Ncgc00138783 Tfa,CCC(C(=O)NC1=CC=C(C=C1)F)SC2=NC3=CC=CC=C3C4=NC(=NN42)CCC5=C(NN=C5C)C.C(=O)(C(F)(F)F)O.C(=O)(C(F)(F)F)O,,,"Selective Inhibitor Targeting Cd47/Sirpα Axis,",731.64,7.37,200.76,4,16,11,Ncgc001387.jpg
+I233,CD140B,Nilotinib,CC1=C(C=C(C=C1)C(=O)NC2=CC(=CC(=C2)C(F)(F)F)N3C=C(N=C3)C)NC4=NC=CC(=N4)C5=CN=CC=C5,Approved,"Benzene And Substituted Derivatives;Member Of (Trifluoromethyl)Benzenes,",Small Molecule;Small Molecule,529.5,4.9,97.6,2,9,6,Nilotinib.jpg
+I234,CD36,Nobiletin,COC1=C(C=C(C=C1)C2=CC(=O)C3=C(O2)C(=C(C(=C3OC)OC)OC)OC)OC,,,Small Molecule,402.4,3,81.7,0,8,7,Nobiletin.jpg
+I235,CD218A,Nsc201631,CCOC(=O)C1=CC=C(C=C1)NC2=C(C(=C(S2)C(=O)C3=CC(=CC=C3)[N+](=O)[O-])N)C#N,,,Small Molecule,436.4,5.3,2,9,7,,Nsc201631.jpg
+I236,CD95,Nsc49652,C1CCNC(C1)C(C2=CC(=NC3=C2C=C(C=C3Cl)Cl)C45CC6CC(C4)CC(C6)C5)O,,,Small Molecule;Small Molecule,445.4,5.96,45.15,2,3,3,Nsc49652.jpg
+I237,CD218A,Nsc80734,C1=CC(=CC=C1C#N)NC(=O)NC2=CC=C(C=C2)OC3=CC=C(C=C3)NC(=O)NC4=CC=C(C=C4)C#N,,,Small Molecule,488.5,4,139,4,4,5,Nsc80734.jpg
+I238,CD38,Ntx-748,O=C1N(C)C2=CC=C(C3=CN=CS3)C=C2C(NC4CCC(OCCOC)CC4)=C1,,,Small Molecule,413.5,3,91.1,,,,Ntx-748.jpg
+I239,CD73,Op-5244,O[C@H]1[C@@H](O)[C@H](N2N=CC3=C(NC4CCCC4)N=C(Cl)N=C32)O[C@@H]1CO[C@]([P](O)(O)=O)(COC)CO,,,Small Molecule Inhibitor,537.89,-1.57,211.35,6,12,10,Op-5244.jpg
+I240,CD73,Oric-533,O[C@H]1[C@@H](O)[C@H](N2C3=NC(Cl)=NC(NC4CCCC4)=C3C=N2)O[C@@H]1CO[C@](P(O)(O)=O)(CO)COCC5=NN=NN5,Phase 1b,,Non-Nucleotide,605.93,-2.41,265.81,7,15,12,Oric-533.jpg
+I241,CD115,Osi-930,FC(F)(F)OC1=CC=C(NC(=O)C2=C(NCC3=CC=NC4=CC=CC=C34)C=CS2)C=C1,Phase 1,Benzene And Substituted Derivatives;Benzene And Substituted Derivatives,Small Molecule;Small Molecule,443.4,6.2,91.5,2,8,6,Osi-930.jpg
+I242,CD135,Pacritinib (Sb-1518),C1CCN(C1)CCOC2=C3COC/C=C/COCC4=CC(=CC=C4)C5=NC(=NC=C5)NC(=C3)C=C2,Phase 3,Phenol Ethers,Small Molecule,472.6,3.8,68.7,1,7,4,Pacritinib.jpg
+I243,CD6,Palbociclib,CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C,Approved,Diazinanes,Small Molecule,447.5,1.8,103,2,8,5,Palbocicli.jpg
+I244,CD117,Pazopanib (Gw786034),CC1=C(C=C(C=C1)NC2=NC=CC(=N2)N(C)C3=CC4=NN(C(=C4C=C3)C)C)S(=O)(=O)N,,Organonitrogen Compounds;Organonitrogen Compounds,Small Molecule;Small Molecule,437.5,3.1,127,2,8,5,Pazopanib.jpg
+I245,CD274,Pcc0208025 (Bms202),CC1=C(C=CC=C1C2=CC=CC=C2)COC3=NC(=C(C=C3)CNCCNC(=O)C)OC,,M-Terphenyl Derivative,Small Molecule,419.5,3.6,72.5,2,5,10,Pcc0208025.jpg
+I246,CD117,Pd-166326,CN1C2=NC(=NC=C2C=C(C1=O)C3=C(C=CC=C3Cl)Cl)NC4=CC=CC(=C4)CO,,Pyridines And Derivatives,Small Molecule,427.3,4,78.4,2,5,4,Pd-166326.jpg
+I247,CD11C,Pd0325901,C1=CC(=C(C=C1I)F)NC2=C(C=CC(=C2F)F)C(=O)NOC[C@@H](CO)O,,,Small Molecule,482.19,3,90.8,4,8,7,Pd0325901.jpg
+I248,CD11C,Pd173074,CCN(CC)CCCCNC1=NC2=NC(=C(C=C2C=N1)C3=CC(=CC(=C3)OC)OC)NC(=O)NC(C)(C)C,,,Small Molecule,523.7,4.5,114,3,8,13,Pd173074.jpg
+I249,CD11C,Pd98059,COC1=CC=CC(=C1N)C2=CC(=O)C3=CC=CC=C3O2,,,Small Molecule,267.28,2.9,61.6,1,4,2,Pd98059.jpg
+I250,CD143,Perindopril,CCC[C@@H](C(=O)OCC)N[C@@H](C)C(=O)N1[C@H]2CCCC[C@H]2C[C@H]1C(=O)O,Approved,Carboxylic Acids And Derivatives,Small Molecule,368.5,0.9,95.9,2,6,9,Perindopri.jpg
+I251,CD117,Pexidartinib (Plx3397),C1=CC(=NC=C1CC2=CNC3=C2C=C(C=N3)Cl)NCC4=CN=C(C=C4)C(F)(F)F,Approved,Pyrrolopyridines,Small Molecule,417.8,4.5,66.5,2,7,5,Pexidartin.jpg
+I252,CD202B,Pexmetinib,CC1=CC=C(C=C1)N2C(=CC(=N2)C(C)(C)C)NC(=O)NCC3=C(C=CC(=C3)F)OC4=CC5=C(C=C4)N(N=C5)CCO,Phase I clinical,,Small-Molecule,556.6,5.32,106.23,3,6,9,Pexmetinib.jpg
+I253,CD192,Pf-04136309,CCC[C@H](C1=CC=C(O1)C)NC2=C(C(=O)C2=O)CC3=C(C(=CC=C3)C(=O)N(C)C)O.O,Clinical trials (Phase II),Thiazolidinone Derivative,Small-Molecule,428.5,3.16,109.08,3,7,8,Pf-0413630.jpg
+I254,CD10,Phosphoramidon,C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OP(=O)(N[C@@H](CC(C)C)C(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)O)O)O)O)O,,Carboxylic Acids And Derivatives,Small Molecule,543.5,-0.2,211,8,11,11,Phosphoram.jpg
+I255,CD221,Picropodophyllin,COC1=CC(=CC(=C1OC)OC)[C@H]2[C@H]3[C@H](COC3=O)[C@H](C4=CC5=C(C=C24)OCO5)O,,Furonaphthodioxole,Natural Compound,414.4,2,92.7,1,8,4,Picropodop.jpg
+I256,CD115,Pimicotinib,CC1=C(C=CC(=N1)NC(=O)N2CCC(C2=O)(C)C)OC3=CC(=NC=C3)C4=CN(N=C4)C,Phase 3,,Small Molecule,420.46,2,102,,,4,Pimicotini.jpg
+I257,CD184,Plerixafor (Amd3100),C1CNCCNCCCN(CCNC1)CC2=CC=C(C=C2)CN3CCCNCCNCCCNCC3,Approved,Azamacrocycle,Small Molecule,502.8,-0.01,78.66,6,8,4,Plerixafor.jpg
+I258,CD117,Ponatinib (Ap24534),CC1=C(C=C(C=C1)C(=O)NC2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)C#CC4=CN=C5N4N=CC=C5,Approved,Benzene And Substituted Derivatives;Benzene And Substituted Derivatives,Small Molecule;Small Molecule,532.6,4.1,65.8,1,8,6,Ponatinib.jpg
+I259,CD43,Pp2,CC(C)(C)N1C2=NC=NC(=C2C(=N1)C3=CC=C(C=C3)Cl)N,,,Small Molecule,301.77,3.02,69.62,1,4,2,Pp2.jpg
+I260,CD49F,Pranlukast,O=C(NC1=C2C(C(C=C(C3=NNN=N3)O2)=O)=CC=C1)C4=CC=C(OCCCCC5=CC=CC=C5)C=C4,Approved,,Cysteinyl Leukotriene Receptor-1 Antagonist,481.5,4.24,123,2,7,10,Pranlukast.jpg
+I261,CD4,Prednisolone,C[C@]12C[C@@H]([C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C)O,Approved;Vet_approved,,Small Molecule,360.4,1.6,94.8,3,5,2,Prednisolo.jpg
+I262,CD13,Probestin,CC(C)C[C@@H](C(=O)N1CCC[C@H]1C(=O)N2CCC[C@H]2C(=O)O)NC(=O)[C@H]([C@@H](CC3=CC=CC=C3)N)O,,,Small Molecule,502.6,-0.9,153,4,7,10,Probestin.jpg
+I263,CD39,Psb -O69,NC1=C(S(=O)(O[Na])=O)C=C(NC2=CC=C(Cl)C=C2)C3=C1C(C4=CC=CC=C4C3=O)=O,,,Anthraquinone Inhibitors,466.44,,,2,5,4,Psb_-O69.jpg
+I264,CD62P,Psi-697,O=C(C1=C(O)C(CC2=CC=C(Cl)C=C2)=NC3=C(CCCC4)C4=CC=C13)O,Phase 2,,Small-Molecule Inhibitor,367.83,5.9,70.4,2,4,3,Psi-697.jpg
+I265,CD117,Quizartinib (Ac220),CC(C)(C)C1=CC(=NO1)NC(=O)NC2=CC=C(C=C2)C3=CN4C5=C(C=C(C=C5)OCCN6CCOCC6)SC4=N3,Approved,Azoles;Azoles,Small Molecule;Small Molecule,560.7,5.6,134,2,8,8,Quizartini.jpg
+I266,CD198,R243,C1C2CC3CC1CC(C2)(C3)OCCN4CC5=CC6=C(C=C5OC4)OCO6,,,Small-Molecule,357.4,3.94,40.16,0,5,4,R243.jpg
+I267,CD10,Racecadotril,CC(=O)SCC(CC1=CC=CC=C1)C(=O)NCC(=O)OCC2=CC=CC=C2,,Carboxylic Acids And Derivatives,Small Molecule,385.5,3.3,97.8,1,5,11,Racecadotr.jpg
+I268,,Raloxifene,C1CCN(CC1)CCOC2=CC=C(C=C2)C(=O)C3=C(SC4=C3C=CC(=C4)O)C5=CC=C(C=C5)O,,Organooxygen Compounds,Small Molecule,473.6,6.1,98.2,2,6,7,Raloxifene.jpg
+I269,CD294,Ramatroban,C1CC2=C(C[C@@H]1NS(=O)(=O)C3=CC=C(C=C3)F)C4=CC=CC=C4N2CCC(=O)O,,Indole Propionic Acid,Small Molecule,416.5,2.9,96.8,2,6,6,Ramatroban.jpg
+I270,CD143,Ramipril,CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@@H](C)C(=O)N2[C@H]3CCC[C@H]3C[C@H]2C(=O)O,Approved,Carboxylic Acids And Derivatives,Small Molecule,416.5,1.4,95.9,2,6,10,Ramipril.jpg
+I271,CD39,Reactive Blue 2,C1=CC=C2C(=C1)C(=O)C3=C(C2=O)C(=C(C=C3NC4=CC(=C(C=C4)NC5=NC(=NC(=N5)NC6=CC(=CC=C6)S(=O)(=O)O)Cl)S(=O)(=O)O)S(=O)(=O)O)N,,,Sulfonated Dyes,774.16,4.4,323,7,14,9,Reactive_B.jpg
+I272,CD115,Regorafenib,CNC(=O)C1=NC=CC(=C1)OC2=CC(=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F)F,Approved,Organooxygen Compounds;Organooxygen Compounds,Small Molecule;Small Molecule,482.8,4.2,92.4,3,8,5,Regorafeni.jpg
+I273,CD181,Reparixin,C[C@H](C1=CC=C(C=C1)CC(C)C)C(=O)NS(=O)(=O)C,Clinical trials,Monoterpenoid.,Small Molecule;Small-Molecule,283.39,2.87,71.62,1,3,5,Reparixin.jpg
+I274,CD80,Rhudex,C1=CC2=C3C(=NN=C2C(=C1)F)C(=O)N(N3)C4=CC=C(C=C4)C(=O)NCC(F)F,Phase 2,,"N-(2,2-Difluoroethyl)-4-(6-Fluoro-3-Oxo-1H-Pyrazolo[4,3-C]Cinnolin-2(3H)-Yl)Benzamide",387.32,2.72,92.67,2,7,5,Rhudex.jpg
+I275,CD6,Ribociclib,CN(C)C(=O)C1=CC2=CN=C(N=C2N1C3CCCC3)NC4=NC=C(C=C4)N5CCNCC5,Approved,Diazinanes,Small Molecule,434.5,2.2,91.2,2,7,5,Ribociclib.jpg
+I276,CD117,Ripretinib,CCN1C2=CC(=NC=C2C=C(C1=O)C3=CC(=C(C=C3Br)F)NC(=O)NC4=CC=CC=C4)NC,Approved,,Small Molecule,510.4,4.1,86.4,3,5,5,Ripretinib.jpg
+I277,CD309,Rivoceranib,C1CCC(C1)(C#N)C2=CC=C(C=C2)NC(=O)C3=C(N=CC=C3)NCC4=CC=NC=C4,,,Small Molecule,397.5,4.1,90.7,2,5,6,Rivocerani.jpg
+I278,CD172A,Rrx-001,C1C(CN1C(=O)CBr)([N+](=O)[O-])[N+](=O)[O-],Phase 3;Phase III trials,Dinitroazetidine Derivative,Pleiotropic Anticancer Agent;Small Molecule,268.02,0.01,111.95,0,5,4,Rrx-001.jpg
+I279,CD192,Rs102895,C1CN(CCC12C3=CC=CC=C3NC(=O)O2)CCC4=CC=C(C=C4)C(F)(F)F,,,Small-Molecule,390.4,4.3,41.57,1,6,3,Rs102895.jpg
+I280,CD226,Salvianolic Acid B,C1=CC(=C(C=C1C[C@H](C(=O)O)OC(=O)/C=C/C2=C3[C@@H]([C@H](OC3=C(C=C2)O)C4=CC(=C(C=C4)O)O)C(=O)O[C@H](CC5=CC(=C(C=C5)O)O)C(=O)O)O)O,,,Natural Compound,718.6,4,278,9,16,14,Salvianoli.jpg
+I281,CD36,Salvianolic Acid B (Sab),OC(=O)[C@@H](CC1=CC=C(O)C(O)=C1)OC(=O)\C=C\C1=CC=C(O)C2=C1[C@@H]([C@H](O2)C1=CC=C(O)C(O)=C1)C(=O)O[C@H](CC1=CC=C(O)C(O)=C1)C(O)=O,,,Small Molecule,718.6,4,278,9,16,14,Salvianoli.jpg
+I282,CD26,Saxagliptin,C1[C@@H]2C[C@@H]2N([C@@H]1C#N)C(=O)[C@H](C34CC5CC(C3)CC(C5)(C4)O)N,Approved,Carboxylic Acid And Derivatives,Small Molecule,315.4,0.7,90.4,2,4,2,Saxaglipti.jpg
+I283,CD182,Sb265610,C1=CC=C(C(=C1)NC(=O)NC2=CC=C(C3=NNN=C23)C#N)Br,,,,357.16,2,106.49,3,4,2,Sb265610.jpg
+I284,CD51,Sb273005,CNC1=CC=CC(=N1)CCOC2=CC3=C(C[C@H](C(=O)N(C3)CC(F)(F)F)CC(=O)O)C=C2,,,Non-Peptide Small Molecule,451.4,3.04,91.76,2,9,8,Sb273005.jpg
+I285,CD155,Sb290157,C1=CC=C(C=C1)C(COCC(=O)N[C@@H](CCCN=C(N)N)C(=O)O)C2=CC=CC=C2,,Arginine Derivative,Small Molecule,412.5,1.63,140.03,4,5,12,Sb290157.jpg
+I286,CD193,Sb‑328437,COC(=O)[C@H](CC1=CC=C(C=C1)[N+](=O)[O-])NC(=O)C2=CC=CC3=CC=CC=C32,,Piperidine‑Based Antagonist,Small-Molecule,378.4,4.19,101.22,1,5,6,Sb‑328437.jpg
+I287,CD183,Sch 546738,CC[C@H]1CN(CCN1C2CCN(CC2)CC3=CC=C(C=C3)Cl)C4=NC(=C(N=C4Cl)C(=O)N)N,,,Small Molecule,492.4,4.1,104.61,2,7,6,Sch_546738.jpg
+I288,CD117,Semaxanib (Su5416),CC1=CC(=C(N1)/C=C\2/C3=CC=CC=C3NC2=O)C,Phase 1,Indoles And Derivatives;Indoles And Derivatives,Small Molecule;Small Molecule,238.28,2.5,44.9,2,1,1,Semaxanib.jpg
+I289,CD172A,Sen177,FC=1N=CC(=CC1)C2=CC=CN=C2N3CCC(C4=NN=CN4C)CC3,,Member Of Bipyridines,Small Molecule,338.39,2.08,59.73,0,6,3,Sen177.jpg
+I290,CD115,Seralutinib,CC1=CC(=CN=C1)C(=O)NC2=CC=CC(=C2)[C@H](C)NC3=NC(=CN=C3)C4=CC(=C(C=C4)OC)OC,,,Small Molecule,469,3.7,98.3,2,7,8,Seralutini.jpg
+I291,CD73,Shr170008,O[C@@H]([C@H]1O)[C@@H](COCP(O)(O)=O)O[C@@H]1N2N=CC3=C2N=C(Cl)=NC3N(C4)CC54CCC6=C5C=CC=C6,,,,538.9,-2.12,172.04,4,11,6,Shr170008.jpg
+I292,CD26,Sitagliptin,C1CN2C(=NN=C2C(F)(F)F)CN1C(=O)C[C@@H](CC3=CC(=C(C=C3F)F)F)N,Approved,Carboxylic Acid And Derivatives,Small Molecule,407.31,0.7,77,1,10,4,Sitaglipti.jpg
+I293,CD117,Sitravatinib,COCCNCC1=CN=C(C=C1)C2=CC3=NC=CC(=C3S2)OC4=C(C=C(C=C4)NC(=O)C5(CC5)C(=O)NC6=CC=C(C=C6)F)F,,,Small Molecule,629.7,5.2,143,3,10,12,Sitravatin.jpg
+I294,CD167B,Sitravatinib (Mgcd516),O=C(C1(C(NC2=CC=C(F)C=C2)=O)CC1)NC3=CC=C(OC4=C5C(C=C(C6=NC=C(CNCCOC)C=C6)S5)=NC=C4)C(F)=C3,,,Small Molecule,629.7,5.17,142.71,3,10,12,Sitravatin.jpg
+I295,CD43,Slf1081851,CCCCCCCCCCC1=CC=C(C=C1)C2=NOC(=N2)CCCN,,,Small Molecule,343.51,6.64,64.94,1,4,13,Slf1081851.jpg
+I296,CD40,Smi 6860766,BrC1=CC(Cl)=C(N/C=C/C(C2=CC=CC=C2)=O)C=C1,,,Small Molecule,336.61,5.3,29.1,1,1,4,Smi_686076.jpg
+I297,CD39,Smi211,CNC(CSC1=NC(N(C2=CC=NC(C)=C2)C3=C4C=CC=C3)=C4N=N1)=O,,,Chemdiv Database Molecues,364.42,,,1,5,5,Smi211.jpg
+I298,CD39,Smi261,CNC(CSC1=NC(N(C2=CC=NC=C2)C3=C4C=CC=C3)=C4N=N1)=O,,,Chemdiv Database Molecues,350.4,,,1,5,5,Smi261.jpg
+I299,CD36,Sms121,O=C(O)COC1=CC=C(/C=C/C(C2=CC=C(N(C)C)C=C2)=O)C=C1OC,,,Small Molecule,355.4,3.4,76.1,1,6,8,Sms121.jpg
+I300,CD39,Sodium Metatungstate,[O-][W](=O)(=O)[O-].[O-][W](=O)(=O)[O-].[O-][W](=O)(=O)[O-].O=[W](=O)=O.O=[W](=O)=O.O=[W](=O)=O.O=[W](=O)=O.O=[W](=O)=O.O=[W](=O)=O.O=[W](=O)=O.O=[W](=O)=O.O=[W](=O)=O.[Na+].[Na+].[Na+].[Na+].[Na+].[Na+],,,"Polyoxometalates, (Polyatomic Anions Composed Of Metal Ions)",1297.28,,702,12,23,22,Sodium_Met.jpg
+I301,CD115,Sorafenib,CNC(=O)C1=NC=CC(=C1)OC2=CC=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F,,Organooxygen Compounds,Small Molecule,464.8,4.1,92.4,3,7,5,Sorafenib.jpg
+I302,CD1A,Sphingosine,CCCCCCCCCCCCC\C=C\[C@@H](O)[C@@H](N)CO,,Organic Nitrogen Compounds,Small Molecule,299.5,5.3,66.5,3,3,15,Sphingosin.jpg
+I303,CD1A,Sphingosine-1-Phosphate,CCCCCCCCCCCCC\C=C\[C@@H](O)[C@@H](N)COP(O)(O)=O,,Sphingolipids;Sphingolipids,Small Molecule;Small Molecule,379.5,1.9,113,4,6,17,Sphingosin.jpg
+I304,CD75,Spp-037,[H][C@]12CC[C@@]3([C@H](CC[C@]3([C@@]1(CC[C@@]4(C[C@@H](CC[C@]24C)OC([C@@H](NS(=O)(C5=CC=C(C6=NON=C56)Cl)=O)CC(O)=O)=O)[H])[H])[H])[C@@H](CCCCC(O)=O)C)C,,,Scaffold-Hopping Approach From Lithocholic Acid To Bishomolithocholic Acid,736.31,8.03,194.37,3,12,14,Spp-037.jpg
+I305,CD196,Sqa1,CC[C@H](C1=CC(=CO1)C(C)C)NC2=C(C(=O)C2=O)NC3=C(C(=NC=C3)C(=O)N(C)C)O,,Squaramide-Based Small Molecule,Small-Molecule,426.5,3.09,124.77,3,8,8,Sqa1.jpg
+I306,CD75,St6Gal1-In-1 (Compound 4E,C[C@@]12[C@](CC[C@]2([H])[C@H](C)CCC(N[C@H](C(O)=O)CC3=CNC4=CC=CC=C34)=O)([H])[C@@]5([H])[C@@](CC1)([H])[C@@]6([C@](C[C@@H](CC6)O)([H])CC5)C,,,Lca-Aromatic Amino Acid Conjugates,562.78,7.73,102.42,4,4,9,St6Gal1-In.jpg
+I307,CD46,Staurosporine,C[C@@]12[C@@H]([C@@H](C[C@@H](O1)N3C4=CC=CC=C4C5=C6C(=C7C8=CC=CC=C8N2C7=C53)CNC6=O)NC)OC,,,Protein Kinase Inhibitor,466.53,3.24,69.45,2,4,2,Staurospor.jpg
+I308,CD117,Su14813,CC1=C(NC(=C1C(=O)NCC(CN2CCOCC2)O)C)/C=C\3/C4=C(C=CC(=C4)F)NC3=O,,,Small Molecule,442.5,0.9,107,4,6,6,Su14813.jpg
+I309,CD106,Succinobucol,CC(C)(C)C1=CC(=CC(=C1O)C(C)(C)C)SC(C)(C)SC2=CC(=C(C(=C2)C(C)(C)C)OC(=O)CCC(=O)O)C(C)(C)C,,Phenol Esters,Small Molecule,616.9,10.9,134,2,7,13,Succinobuc.jpg
+I310,CD36,Sulfo-N-Succinimidyl Oleate (Sso),CCCCCCCC/C=C\CCCCCCCC(=O)ON1C(=O)CC(C1=O)S(=O)(=O)[O-].[Na+],,,,481.6,,129,0,7,18,Sulfo-N-Su.jpg
+I311,CD115,Sunitinib,CCN(CC)CCNC(=O)C1=C(NC(=C1C)/C=C\2/C3=C(C=CC(=C3)F)NC2=O)C,,Indoles And Derivatives;Indoles And Derivatives;Indoles And Derivatives,Small Molecule;Small Molecule;Small Molecule;Small Molecule;Small Molecule;Small Molecule,398.4,2.6,77.2,3,4,7,Sunitinib.jpg
+I312,CD120B,Suramin,CC1=C(C=C(C=C1)C(=O)NC2=C3C(=CC(=CC3=C(C=C2)S(=O)(=O)O)S(=O)(=O)O)S(=O)(=O)O)NC(=O)C4=CC(=CC=C4)NC(=O)NC5=CC=CC(=C5)C(=O)NC6=C(C=CC(=C6)C(=O)NC7=C8C(=CC(=CC8=C(C=C7)S(=O)(=O)O)S(=O)(=O)O)S(=O)(=O)O)C,Phase 2;Phase 3,Benzene And Substituted Derivatives,Sulfonated Dyes;Sulfonate Dyes;Small Molecule,1297.28,1.5,534,12,23,22,Suramin.jpg
+I313,CD85D,Tak-715,O=C(C1=CC=CC=C1)NC2=NC=CC(C3=C(N=C(S3)CC)C4=CC=CC(C)=C4)=C2,,,Small Molecule,399.51,5.57,83.12,1,3,6,Tak-715.jpg
+I314,CD117,Tandutinib (Mln518),CC(C)OC1=CC=C(C=C1)NC(=O)N2CCN(CC2)C3=NC=NC4=CC(=C(C=C43)OC)OCCCN5CCCCC5,Phase 1,Diazinanes,Small Molecule,562.7,4.6,92.3,1,8,10,Tandutinib.jpg
+I315,CD151,Tau (2-Thio-6-Azauridine),O[C@H]1[C@H](N2C(NC(C=N2)=O)=S)O[C@@H]([C@H]1O)CO,,,Small Molecule,261.26,-1.5,147,4,7,2,Tau_(2-Thi.jpg
+I316,CD49B,Tc-I 15,O=[S](N(CSC(C)1C)[C@@H]1C(N[C@H](C(O)=O)CNC(NCC2=CC=CC=C2)=O)=O)(C3=CC=CC=C3)=O,Phase 2,,Small-Molecule Inhibitor,520.62,1.85,178.59,4,7,12,Tc-I_15.jpg
+I317,CD49D,Tcs 2314 (Compound 3),O=C(O)CC1CCN(C([C@H]2N(C(CC3=CC=C(NC(NC4=CC=CC=C4C)=O)C=C3)=O)CCOC2)=O)CC1,,,,522.59,1.68,128.28,3,6,11,Tcs_2314_(.jpg
+I318,CD4,Temsavir,CC1=NN(C=N1)C2=NC=C(C3=C2NC=C3C(=O)C(=O)N4CCN(CC4)C(=O)C5=CC=CC=C5)OC,Investigational,,Small Molecule,473.5,1.7,126,1,7,5,Temsavir.jpg
+I319,CD10,Thiorphan (Dl),C1=CC=C(C=C1)CC(CS)C(=O)NCC(=O)O,,,Small Molecule,253.32,1.3,67.4,3,4,6,Thiorphan.jpg
+I320,CD202B,Tie2 Kinase Inhibitor,COC1=CC2=C(C=C1)C=C(C=C2)C3=C(NC(=N3)C4=CC=C(C=C4)S(=O)C)C5=CC=NC=C5,,Member Of Imidazoles.,Small-Molecule,439.5,,,1,5,5,Tie2_Kinas.jpg
+I321,CD41,Tirofiban,CCCCS(=O)(=O)N[C@@H](CC1=CC=C(C=C1)OCCCCC2CCNCC2)C(=O)O,Approved,,Small Molecule,440.6,1.43,113.11,3,7,14,Tirofiban.jpg
+I322,CD117,Tivozanib,CC1=CC(=NO1)NC(=O)NC2=C(C=C(C=C2)OC3=C4C=C(C(=CC4=NC=C3)OC)OC)Cl,,Organooxygen Compounds,Small Molecule,454.9,4,108,2,7,6,Tivozanib.jpg
+I323,CD156B,Tmi-1,CC#CCOC1=CC=C(C=C1)S(=O)(=O)N2CCSC([C@@H]2C(=O)NO)(C)C,,Hydroxamate-Based Inhibitor,,398.5,1.6,129.62,2,7,5,Tmi-1.jpg
+I324,CD13,Tosedostat,CC(C)C[C@H]([C@@H](C(=O)NO)O)C(=O)N[C@@H](C1=CC=CC=C1)C(=O)OC2CCCC2,,,Small Molecule,406.5,2.3,125,4,6,10,Tosedostat.jpg
+I325,CD51,Tr-14035,COC1=C(C2=CC=C(C[C@@H](C(O)=O)NC(C3=C(Cl)C=CC=C3Cl)=O)C=C2)C(OC)=CC=C1,Phase 1,,Tr-14035 Is A Orally Active Dual Α4Β7/Α4Β1 Integrin Antagonist,474.33,5.61,84.86,2,5,9,Tr-14035.jpg
+I326,CD1A,Triamcinolone,[H][C@@]12C[C@@H](O)[C@](O)(C(=O)CO)[C@@]1(C)C[C@H](O)[C@@]1(F)[C@@]2([H])CCC2=CC(=O)C=C[C@]12C,Approved;Investigational,Steroids And Steroid Derivatives,Small Molecule,394.4,1.2,115,4,7,2,Triamcinol.jpg
+I327,CD39,Tryptamine Derivative,OC1=C(C=C(Cl)C=C1Cl)/C=N/CCC2=CNC3=C2C=CC=C3,,,Schiff Bases,333.21,,,2,2,4,Tryptamine.jpg
+I328,CD4,Tunicamycin,CC(C)CCCCCCCCC/C=C/C(=O)N[C@@H]1[C@H]([C@H]([C@H](O[C@H]1O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)NC(=O)C)C[C@H]([C@@H]3[C@H]([C@H]([C@@H](O3)N4C=CC(=O)NC4=O)O)O)O)O)O,,,N-Glycosylation Inhibitor,830.9,0.2,306,11,16,20,Tunicamyci.jpg
+I329,CD191,Ucb35625,CC[N+]1(CCC(CC1)NC(=O)C2C3=C(C=CC(=C3)Cl)OC4=C2C=C(C=C4)Cl)CC5=CCCCCCC5.[I-],,Piperazine Derivativ;Benzyl‑Piperidinium Aryl Urea,Small-Molecule;Small-Molecule,655.4,8.2,38.33,1,3,5,Ucb35625.jpg
+I330,CD14,Vb-201,OC(CCCCO[C@@H](COP([O-])(OCC[N(CH3)3+])=O)COCCCCCCCCCCCCCCCC)=O,,,Small Molecule,,,,,,,Vb-201.jpg
+I331,CD44,Verbascoside,C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H](O[C@@H]([C@H]2OC(=O)/C=C/C3=CC(=C(C=C3)O)O)CO)OCCC4=CC(=C(C=C4)O)O)O)O)O)O,,,(Acteoside) Natural Product,624.59,-0.5,245.29,9,15,11,Verbascosi.jpg
+I332,CD199,Vercirnon (Gsk‑1605786),CC(C)(C)C1=CC=C(C=C1)S(=O)(=O)NC2=C(C=C(C=C2)Cl)C(=O)C3=CC=[N+](C=C3)[O-],Clinical trials (Phase III for Crohn’s),,Small-Molecule,444.9,4.58,97.08,1,5,6,Vercirnon.jpg
+I333,CD195,Vicriviroc (Sch-417690),C[C@H]1CN(CCN1[C@@H](COC)C2=CC=C(C=C2)C(F)(F)F)C3(CCN(CC3)C(=O)C4=C(N=CN=C4C)C)C,Clinical trials (Phase III),Piperazine,Small-Molecule,533.6,3.75,61.8,0,9,6,Vicriviroc.jpg
+I334,CD26,Vildagliptin,C1C[C@H](N(C1)C(=O)CNC23CC4CC(C2)CC(C4)(C3)O)C#N,Approved,Carboxylic Acid And Derivatives,Small Molecule,303.4,0.9,76.4,2,4,3,Vildaglipt.jpg
+I335,CD43,Wortmannin,CC(=O)O[C@@H]1C[C@]2([C@@H](CCC2=O)C3=C1[C@]4([C@H](OC(=O)C5=COC(=C54)C3=O)COC)C)C,,Heteropentacyclic Compound,Small Molecule,428.43,1.18,109.11,0,8,4,Wortmannin.jpg
+I336,CD184,Wz811,C1=CC=NC(=C1)NCC2=CC=C(C=C2)CNC3=CC=CC=N3,,,,290.4,3.4,49.8,2,4,6,Wz811.jpg
+I337,CD73,Xc-12,N#CC1=CC=C(O[C@H]2CN(C3=CC(C4=CNC(NC4=O)=O)=NNC3=O)CC2)C=C1C(F)(F)F,,,"1H,3H-Dihydro-2,4-Pyrimidinone Moiety",460.37,1.37,147.73,3,9,5,Xc-12.jpg
+I338,CD11C,Y27632,C[C@H](C1CCC(CC1)C(=O)NC2=CC=NC=C2)N,,,Small Molecule,247.34,0.9,68,2,3,3,Y27632.jpg
+I339,CD125,Ym-90709,CC1(CC2=CC(=C(C=C2C3=CC4=NC5=CC=CC=C5N=C4N31)OC)OC)C,,,Small Molecule,359.4,3.6,49.2,0,4,2,Ym-90709.jpg
+I340,CD213A2,Z169667518,C1=CC=C(C=C1)C#CC2=CC=C(C=C2)C(=O)NCCC3=NN=C4N3C=CC=C4,,,Small Molecule,366.4,4.5,59.3,1,3,6,Z169667518.jpg
+I341,CD194,Zelnecirnon,CC1=C(C(=NC(=N1)N2CC(C2)[C@H]3CCCN(C3)C4CC(C4)(C)C(=O)O)N[C@H](C)C5=C(C=C(C=C5)Cl)Cl)Cl,Clinical,,Small-Molecule,566.9,4.14,81.59,2,7,7,Zelnecirno.jpg

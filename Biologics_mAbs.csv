@@ -1,0 +1,234 @@
+BiologicID,TargetName,Name,ClinicalStatus,Company,References
+B001,CD2,LT2,Phase 1/2,SYnAbs S.A.,https://pubmed.ncbi.nlm.nih.gov/9834211/
+B003,CD2,RPA-2.10,NULL,NULL,NULL
+B004,CD2,T11.1/T11.2/T11.3,NULL,NULL,NULL
+B005,CD2,Siplizumab ,Phase 1,MedImmune ,https://pubmed.ncbi.nlm.nih.gov/19623014/
+B006,CD5,UCHT2,NULL,NULL,NULL
+B007,CD5,Leu-1,NULL,NULL,NULL
+B008,CD5,T10B9.1A-31,NULL,NULL,NULL
+B009,CD6,BL-D6,NULL,NULL,NULL
+B011,CD7,CD7-6B7,NULL,NULL,NULL
+B012,CD7,OTL-103,Phase 1/2,Orchard Therapeutics,https://clinicaltrials.gov/study/NCT03837483
+B013,CD7,T3-3A1,NULL,NULL,NULL
+B014,CD10,JMAM-1,NULL,NULL,NULL
+B016,CD19,Rituximab ,Approved,Roche(Genentech),https://books.google.co.in/books?id=2l-4BAAAQBAJ&pg=PA4&redir_esc=y#v=onepage&q&f=false
+B018,CD20,Rituximab,Approved,Roche(Genentech),https://books.google.co.in/books?id=2l-4BAAAQBAJ&pg=PA4&redir_esc=y#v=onepage&q&f=false
+B019,CD20,Ocrelizumab,Approved,Roche(Genentech),https://www.theguardian.com/society/article/2024/jul/12/multiple-sclerosis-england-10-minute-jab-ocrelizumab
+B020,CD20,Ofatumumab,Approved,Novartis,https://link.springer.com/article/10.1007/s40265-021-01650-7
+B022,CD22,Inotuzumab,Approved,Pfizer,https://pubmed.ncbi.nlm.nih.gov/38780741/
+B023,CD22,Ozogamicin,Approved,Pfizer,https://pubmed.ncbi.nlm.nih.gov/28819740/
+B024,CD22,Epratuzumab,Phase 3,Immunomedics,https://seekingalpha.com/news/2662465-epratuzumab-flunks-two-phase-3-studies-immunomedics-plummets-42-percent-premarket
+B025,CD23,Lumiliximab,Discontinued,NULL,NULL
+B026,CD24,ALB9 ,NULL,NULL,NULL
+B027,CD24,SWA11 ,Preclinical ,Immunomedics,NULL
+B028,CD25,Basiliximab ,Approved,Novartis,https://pubmed.ncbi.nlm.nih.gov/12612576/
+B029,CD25,Siltuximab ,Approved,"Janssen Biotech, Inc.",https://aacrjournals.org/clincancerres/article/21/5/950/247784/FDA-Approval-Siltuximab-for-the-Treatment-of
+B030,CD26,YS110,Phase 2,"Kissei Pharmaceutical Co., Ltd",https://pubmed.ncbi.nlm.nih.gov/34590026
+B031,CD27,Varlilumab,Phase 2,Celldex Therapeutics,https://ashpublications.org/blood/article/134/Supplement_1/1591/427311/The-DIAL-Study-Dual-Immunomodulation-in-Aggressive
+B032,CD29,Natalizumab,Approved,Biogen,https://www.fiercepharma.com/pharma/tysabri-safety-falls-under-emea-scrutiny
+B034,CD30,Brentuximab vedotin,Approved,Seagen,http://www.onclive.com/web-exclusives/fda-approves-brentuximab-vedotin-for-ctcl
+B035,CD31,Ab62 ,Preclinical ,NULL,NULL
+B036,CD33,Gemtuzumab ozogamicin,Approved,Pfizer (Wyeth Pharmaceuticals),https://www.ema.europa.eu/en/medicines/human/EPAR/mylotarg-0
+B038,CD34,QBEnd10,Preclinical ,Sera-Lab,NULL
+B041,CD36,FA6-152,Preclinical ,NULL,NULL
+B042,CD37,Otlertuzumab (TRU-016) ,Phase 1/2,"Emergent BioSolutions, Inc.",https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.14464
+B044,CD38,Daratumumab,Approved,"Janssen Biotech, Inc.",https://www.healio.com/news/hematology-oncology/20180508/fda-approves-darzalex-for-newly-diagnosed-transplantineligible-multiple-myeloma
+B045,CD38,Isatuximab,Approved,Sanofi,https://www.ema.europa.eu/en/medicines/human/EPAR/sarclisa
+B046,CD39,IPH5201,Phase 2,AstraZeneca & Innate Pharma,https://www.innate-pharma.com/products/iph5201
+B047,CD40,Abiprubart,Phase 2,"Kiniksa Pharmaceuticals, Ltd.",https://ard.bmj.com/content/83/Suppl_1/81
+B048,CD40,Selicrelumab (RO7009789),Phase 1/2,Roche (Hoffmann-La Roche),https://www.mycancergenome.org/content/drugs/selicrelumab/
+B049,CD40,Lucatumumab,Preclinical,Chiron Corporation,NULL
+B050,CD41,Abciximab,Approved,"Centocor, Inc.",https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/103575s5318lbl.pdf
+B052,CD44,RG7356,Phase 1,Roche (Hoffmann-La Roche),https://pmc.ncbi.nlm.nih.gov/articles/PMC5346770/
+B053,CD45,BC8,Preclinical,Actinium Pharmaceuticals,NULL
+B055,CD45,HI30,Preclinical,BD Biosciences,NULL
+B057,CD51,Abituzumab,Discontinued,NULL,NULL
+B058,CD54, BI-505,Discontinued,NULL,NULL
+B067,CD74,Milatuzumab,Discontinued,Immunomedics,NULL
+B069,CD74,LL1 mAb,Discontinued,NULL,NULL
+B078,CD96,Nelistotug,NULL,NULL,NULL
+B081,CD100,Pepinemab,Phase 1/2,Vaccinex,https://clinicaltrials.gov/study/NCT04815720
+B084,CD105,Carotuximab,Phase 2/3,TRACON Pharmaceuticals,https://go.drugbank.com/drugs/DB06322/clinical_trials?conditions=DBCOND0081009&phase=3&purpose=treatment&status=completed
+B086,CD112,Remzistotug,Preclinical,NULL,NULL
+B087,CD114,Anumigilimab,NULL,NULL,NULL
+B088,CD115,Cabiralizumab,Discontinued,Five Prime Therapeutics,NULL
+B089,CD116,Mavrilimumab,Phase 2/3,Kiniksa Pharmaceuticals,https://investors.kiniksa.com/news-releases/news-release-details/kiniksa-outlines-next-steps-development-mavrilimumab
+B090,CD117,Opelkibart,NULL,NULL,NULL
+B091,CD123,Bexatamig,NULL,NULL,NULL
+B092,CD124,Comekibart,Phase 2/3,Sanofi,https://synapse.patsnap.com/drug/364d2632c3a84514b6d18f832d1e5493
+B093,CD125,Benralizumab,Approved,AstraZeneca,https://go.drugbank.com/drugs/DB12023
+B094,CD126,Levilimab,"Approved (Russia only), Phase 3",BIOCAD,https://pmc.ncbi.nlm.nih.gov/articles/PMC8479713/
+B095,CD127,Lusvertikimab,Phase 2,OSE Immunotherapeutics SA,https://www.ose-immuno.com/en/our-products/ose-127-modular/
+B096,CD131,Birinkibart,NULL,NULL,NULL
+B098,CD134,Amlitelimab,Phase 2/3,Sanofi,https://www.sanofi.com/en/media-room/press-releases/2024/2024-03-11-06-00-00-2843456
+B100,CD135,Emirodatamab,Discontinued,NULL,NULL
+B102,CD136,Narnatumab,Discontinued,NULL,NULL
+B103,CD137,Nebratamig1,Phase 1/2,Compass Therapeutics,https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/search/?all=true
+B105,CD142,Samatatug,Discontinued,Exelixis,NULL
+B106,CD146,Imaprelimab,Discontinued,NULL,NULL
+B108,CD152,Bavunalimab,Discontinued,NULL,NULL
+B109,CD154,Dapirolizumab,Phase 3,Union Chimique Belge,https://investors.biogen.com/news-releases/news-release-details/dapirolizumab-pegol-phase-3-data-presented-american-college
+B114,CD162,Cepeprubart,NULL,NULL,NULL
+B116,CD163,Zovostotug,Phase 1/2,OncoResponse,https://synapse.patsnap.com/drug/4db8dae6df8a4e2d9bbc4e990991f0c0
+B118,CD164,Ontuxizumab,Discontinued,NULL,NULL
+B119,CD166,Praluzatamab,Phase 2,CytomX Therapeutics,https://pmc.ncbi.nlm.nih.gov/articles/PMC9365353/
+B123,CD184,Ulocuplumab,Discontinued,NULL,NULL
+B124,CD192,Plozalizumab,Discontinued,NULL,NULL
+B125,CD194,Mogamulizumab,Approved,"Kyowa Kirin Co., Ltd",https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/761051Orig1s000TOC.cfm
+B126,CD200,Samalizumab,Discontinued,NULL,NULL
+B127,CD200,Ucenprubart,Discontinued,NULL,NULL
+B128,CD205,Oberotatug,Phase 1,Oxford BioTherapeutics,"https://www.pharmaceutical-technology.com/data-insights/oberotatug-ravtansine-oxford-biotherapeutics-ovarian-cancer-likelihood-of-approval/#:~:text=Oberotatug%20ravtansine%20by%20Oxford%20BioTherapeutics%20for%20Ovarian%20Cancer:%20Likelihood%20of%20Approval,-Brought%20to%20you&text=Oberotatug%20ravtansine%20is%20under%20clinical,Buy%20the%20report%20here."
+B131,CD217,Brodalumab,Approved,Valeant Pharmaceuticals,https://web.archive.org/web/20191211203533/https://www.fda.gov/news-events/press-announcements/fda-approves-new-psoriasis-drug
+B132,CD220,Ersodetug,Phase 3,Rezolute,https://ir.rezolutebio.com/news/detail/343/fda-grants-orphan-drug-designation-to-rezolutes-ersodetug-rz358-for-the-treatment-of-hypoglycemia-due-to-tumor-hyperinsulinism
+B133,CD220,Valanafusp,Phase 1/2,ArmaGen,https://pubmed.ncbi.nlm.nih.gov/29976218/
+B134,CD220,Verenafusp,NULL,NULL,NULL
+B135,CD221,Lonigutamab,Phase 2/3,Acelyrin,https://www.ophthalmologytimes.com/view/acelyrin-unveils-phase-3-program-design-for-lonigutamab-in-thyroid-eye-disease
+B137,CD221,Teprotumumab,Approved,Horizon Therapeutics,https://link.springer.com/article/10.1007/s10792-021-01706-3
+B138,CD221,Veligrotug,Phase 3,Viridian Therapeutics,https://investors.viridiantherapeutics.com/news/news-details/2025/Viridian-Therapeutics-Announces-Positive-Long-Term-Durability-Data-from-the-Veligrotug-Phase-3-THRIVE-Clinical-Trial-in-Patients-with-Active-Thyroid-Eye-Disease-TED/default.aspx
+B139,CD223,Alcestobart,Phase 3,Y-Biologics,https://synapse.patsnap.com/drug/ad915d269a5d41889cec0e91107d4e3a
+B141,CD223,Brivestobart,Phase 1/2,Biosion,https://synapse.patsnap.com/drug/814d40d6aeec4050870bde58f6843b90
+B142,CD223,Bulumtatug,NULL,NULL,NULL
+B143,CD223,Cugrastomig,NULL,NULL,NULL
+B144,CD223,Encelimab,NULL,NULL,NULL
+B145,CD223,Fanastomig,NULL,NULL,NULL
+B146,CD223,Favezelimab,NULL,NULL,NULL
+B147,CD223,Fianlimab,NULL,NULL,NULL
+B148,CD223,Ieramilimab,NULL,NULL,NULL
+B149,CD223,Miptenalimab,NULL,NULL,NULL
+B150,CD223,Negalstobart,NULL,NULL,NULL
+B151,CD223,Relatlimab,Approved,Bristol-Myers Squibb,https://www.businesswire.com/news/home/20220304005561/en/U.S.-Food-and-Drug-Administration-Approves-First-LAG-3-Blocking-Antibody-Combination-Opdualag%E2%84%A2-nivolumab-and-relatlimab-rmbw-as-Treatment-for-Patients-with-Unresectable-or-Metastatic-Melanoma
+B152,CD223,Tuparstobart,NULL,NULL,NULL
+B155,CD232,Bemarituzumab,Phase 3,Amgen,https://ascopubs.org/doi/10.1200/JCO.2022.40.16_suppl.TPS4164
+B157,CD240D,Roledumab,Phase 3,LFB Biotechnologies,https://www.tandfonline.com/doi/full/10.1080/19420862.2018.1415671#d1e698
+B158,CD240D,Trinbelimab,Approved,Bharat Serums and Vaccines Ltd.,https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-tremelimumab-combination-durvalumab-and-platinum-based-chemotherapy-metastatic-non
+B161,CD248,Ontuxizumab,Phase 2,Morphotek,https://adisinsight.springer.com/drugs/800032178
+B162,CD252,Amlitelimab,Phase 2,Sanofi,https://www.sanofi.com/en/media-room/press-releases/2024/2024-03-11-06-00-00-2843456
+B163,CD252,Brivekimig1,Phase 2,Sanofi,https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/search/?all=true
+B164,CD254,Denosumab,Approved,Amgen,http://www.medpagetoday.com/Endocrinology/Osteoporosis/20432
+B165,CD254,Narlumosbart,"Approved (China), Phase 3",CSPC Pharmaceutical Group,https://pubmed.ncbi.nlm.nih.gov/38112898/
+B166,CD256,Sibeprenlimab,Phase 3,Otsuka Pharmaceutical,https://www.otsuka-us.com/news/otsuka-sibeprenlimab-phase-3-data-show-statistically-significant-and-clinically-meaningful
+B167,CD256,Zigakibart,Phase 3,Novartis,https://www.kireports.org/article/S2468-0249(24)00451-0/fulltext
+B168,CD257,Belimumab,Approved,GSK,http://www.hopkinsarthritis.org/arthritis-news/lupus-news/belimumab-the-1st-drug-to-be-fda-approved-for-the-treatment-of-lupus-since-1955/
+B169,CD258,Quisovalimab,Phase 2,Avalo Therapeutics,"https://go.drugbank.com/drugs/DB16482/clinical_trials?conditions=DBCOND0037434&phase=2&purpose=treatment&status=completed#:~:text=Quisovalimab%20Completed%20Phase%202%20Trials%20for%20Non%2DEosinophilic%20Asthma%20Treatment,-Back%20to%20Quisovalimab&text=A%20Study%20to%20Evaluate%20the,Poorly%20Controlled%20Non%2DEosinophilic%20Asthma."
+B170,CD262,Aplitabart,Phase 1/2,IGM Biosciences,https://www.mayo.edu/research/clinical-trials/cls-20560745
+B171,CD262,Benufutamab,Discontinued,NULL,NULL
+B172,CD262,Tilogotamab ,Discontinued,NULL,NULL
+B173,CD268,Ianalumab,Phase 3,Novartis,https://www.clinicaltrials.gov/show/NCT03656562
+B174,CD269,Alnuctamab,Phase 1/2,Bristol-Myers Squibb,https://ashpublications.org/blood/article/142/Supplement%201/2011/498889/Alnuctamab-ALNUC-BMS-986349-CC-93269-a-2-1-B-Cell
+B175,CD269,Belantamab,Withdrawn,GSK,NULL
+B176,CD269,Cizutamig,Phase 1/2,EpimAb Biotherapeutics,https://synapse.patsnap.com/drug/73c50bb21e434ff59eb38d80fc142366
+B177,CD269,Elranatamab,Approved,Pfizer,https://web.archive.org/web/20230815075256/https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-elranatamab-bcmm-multiple-myeloma
+B178,CD269,Etentamig,Phase 1/2,EpimAb Biotherapeutics,https://www.myeloma.org/sparkcures/trial/1245/NCT05259839
+B179,CD269,Ingitamig,Discontinued,Dragonfly Therapeutics,NULL
+B180,CD269,Ispectamab,Phase 1/2,Sutro Biopharma,https://synapse.patsnap.com/drug/1a5c7af8e594419e879e4d5ad51449b5
+B181,CD269,Linvoseltamab,Phase 2,Regeneron Pharmaceuticals,https://ascopubs.org/doi/10.1200/JCO.24.01008
+B182,CD269,Pamlectabart,Phase 1/2,Heidelberg Pharma AG,https://synapse.patsnap.com/drug/59f98547a02f4e16ba875b0dc9685ab8
+B183,CD269,Podentamig1,Phase 1/2,Harpoon Therapeutics,https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/therasummary/?INN=podentamig1&format=Trispecific+Mixed+scFv+and+Single+Domains+(VH-VH%27-scFvhl);+Bispecific+entry&clintrial=Phase-I&status=Active&target=TNFRSF17/BCM/BCMA/CD269/TNFRSF13A;ALB&yearprop=2024&isotype=na;na&heavy1=EVQLVESGGGLVQPGRSLTLSCAASTNIFSISPYGWYRQAPGKQRELVAAIHGTSTLYADSVKGRFTISRDNAKNSIYLQMNSLRPEDTALYYCNKVPWGDYHPGNVYWGQGTQVTVSS&light1=na&heavy2=EVQLVESGGGLVQPGNSLRLSCAASGFTFSKFGMSWVRQAPGKGLEWVSSISGSGRDTLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTAVYYCTIGGSLSVSSQGTLVTVSS&light2=na&struc100=None;None&struc99=None;None&struc95to98=None;8z8v:B&yearrec=2024&companies=Harpoon+Therapeutics&cond_approved=na&cond_active=Multiple+myeloma&cond_disc=na&dev_tech=&notes=Humanised+VH1:+vicpac/homosap.+Godatamig+VH2+and+Podentamig+VH2+have+the+same+sequence
+B184,CD269,Teclistamab,Approved,"Janssen Biotech, Inc.",https://www.jnj.com/janssen-marks-first-approval-worldwide-for-tecvayli-teclistamab-with-ec-authorisation-of-first-in-class-bispecific-antibody-for-the-treatment-of-patients-with-multiple-myeloma
+B185,CD269,Velinotamig,Phase 1/2,Genrix Bio,https://www.globenewswire.com/news-release/2025/06/04/3093963/0/en/Cullinan-Therapeutics-Licenses-Rights-to-Velinotamig-a-Clinical-Stage-BCMA-Directed-Bispecific-T-Cell-Engager-from-Genrix-Bio-for-Development-in-Autoimmune-Diseases.html
+B186,CD269,Vonsetamig,Phase 1/2,Regeneron,https://www.regeneron.com/science/investigational-pipeline
+B187,CD274,Acasunlimab,Phase 1/2,Genmab,https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.2533
+B189,CD274,Adebrelimab,Phase 3,Jiangsu Hengrui Pharmaceuticals,"https://www.sciencedirect.com/science/article/abs/pii/S1470204522002248#:~:text=Findings,and%20unknown%20cause%20of%20death)."
+B190,CD274,Amostomig,Phase 1/2,Biocad CJSC,"https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/therasummary/?INN=amostomig&format=Bispecific+mAb&clintrial=Phase-I/Phase-II&status=Active&target=IAP/CD47/MER6/OA3;PDL1/CD274&yearprop=2024&isotype=G1;G1&heavy1=QVQLVESGGGLVQPGGSLRLSCAASGFTFSRYWMYWVRQAPGKGLEWVSSIEDSSINTGGGTETTYYTDSVKGRFTISRDNAKNTLYLQMNSLRAEDTAVYYCAKGDYYCTTYECQHYYGMDYWGQGTTVTVSS&light1=QTVVTQEPSLSVSPGGTVTLTCGLSSGTVTAINYPGWYQQTPGQAPRTLIYNTNTRHSGVPDRFSGSISGNKAALTITGAQAEDEADYYCALYMGNGGHMFGGGTKLTVL&heavy2=EVQLVESGGGVVRPGGSLRLSCAASGFTFDDYAMSWVRQAPGKGLEWVSDISWSGSNTNYADSVKGRFTISRDNAKNSLYLQMNSLRAEDTALYHCARAPLLLAMTFGVGSWGQGTLVTVSS&light2=QTVVTQEPSLSVSPGGTVTLTCGLSSGTVTAINYPGWYQQTPGQAPRTLIYNTNTRHSGVPDRFSGSISGNKAALTITGAQAEDEADYYCALYMGNGGHMFGGGTKLTVL&struc100=None;None&struc99=None;None&struc95to98=None;None&yearrec=2024&companies=Biocad+CJSC&cond_approved=na&cond_active=Solid+tumours&cond_disc=na&dev_tech=&notes=Fv2+same+sequence+as+Manelimab#:~:text=Model%20the%20variable%20domain%20structure,H%5D%20%5BFv%202%20L%5D"
+B191,CD274,Atezolizumab,Approved,Roche(Genentech),https://web.archive.org/web/20191211202235/https://www.fda.gov/news-events/press-announcements/fda-approves-new-targeted-treatment-bladder-cancer
+B192,CD274,Avelumab,Approved,Pfizer,https://web.archive.org/web/20191211203532/https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-rare-form-skin-cancer
+B193,CD274,Benmelstobart,Phase 3,Chia Tai Tianqing Pharmaceutical,https://pubmed.ncbi.nlm.nih.gov/38992123/
+B194,CD274,Betifisolimab,Approved,Suzhou Transcenta Therapeutics,https://www.cancer.gov/news-events/cancer-currents-blog/2024/fda-toripalimab-nasopharyngeal-cancer
+B195,CD274,Bintrafusp,Phase 1/2,Merck KGaA,"https://pubmed.ncbi.nlm.nih.gov/39052242/#:~:text=Results:%20At%20data%20cutoff%2C%20146,ClinicalTrials.gov%20Identifier:%20NCT04246489."
+B196,CD274, Cemavafusp,Phase 1,Molecular Templates,https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/therasummary/?INN=cemavafusp&format=Fusion+Protein+(Toxin+fused+to+an+scFv)&clintrial=Phase-I&status=Active&target=PDL1/CD274&yearprop=2023&isotype=na&heavy1=EVQLQQSGPELVKPGASVKISCKTSGYTFTEYTMHWVKQRHGKSLEWIGGINPNNGGTWYNQKFKGKATLTVDKSSSTAYMELRSLTSEDSAVYFCARPYYYGSREDYFDYWGQGTTLTVSS&light1=DIQMTQSPSSLSASVGDRVTITCSASSSVSYMYWYQQKPRSSPKPWIYLTSNLASGVPARFSGSGSGTSYSLTISSMEAEDAATYYCQQWSSNPPTFGGGTKLELK&heavy2=na&light2=na&struc100=None&struc99=None&struc95to98=None&yearrec=2023&companies=TBC&cond_approved=na&cond_active=Head+and+neck+cancer;Non-small+cell+lung+cancer;Solid+tumours&cond_disc=na&dev_tech=&notes=
+B197,CD274,Cosibelimab,Approved,Checkpoint Therapeutics,https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cosibelimab-ipdl-metastatic-or-locally-advanced-cutaneous-squamous-cell-carcinoma
+B198,CD274,Danburstotug,Phase 1/2,ImmuneOncia Therapeutics,"https://adisinsight.springer.com/drugs/800045297#:~:text=Most%20Recent%20Events%20*%2013%20Jun%202024,disease)%20in%20June%202024%20(IV%2C%20infusion)%2C%20(NCT06365840)"
+B199,CD274,Durvalumab,Approved,AstraZeneca,https://web.archive.org/web/20220906053710/https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-durvalumab-locally-advanced-or-metastatic-biliary-tract-cancer
+B200,CD274,Emfizatamab2,Phase 2,Sichuan Baili Pharmaceutical,https://adisinsight.springer.com/drugs/800054422
+B201,CD274,Envafolimab,Phase 1/2,3D Medicines,https://www.annalsofoncology.org/article/S0923-7534(23)03025-9/fulltext
+B202,CD274,Erfonrilimab,Phase 3,Jiangsu Alphamab Biopharmaceuticals,"https://pubmed.ncbi.nlm.nih.gov/12498017/#:~:text=In%20October%202001%2C%20phase%20III%20monotherapy%20trials,phase%20I%20studies%20in%20January%202002%20[439189]."
+B203,CD274,Garivulimab,Phase 1/2,BeiGene,"https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(23)00494-7/fulltext#:~:text=In%20this%20single%2Darm%20phase%20II%20clinical%20trial%20of%20durvalumab,over%20the%20course%20of%20treatment."
+B204,CD274,Itanistomig,Phase 1,Centessa Pharmaceuticals,https://veri.larvol.com/trials/ovarian-cancer/cancer
+B205,CD274,Lesabelimab,Phase 1/2,Dragonboat Biopharmaceutical,https://www.pharmaceutical-technology.com/data-insights/lesabelimab-dragonboat-biopharmaceutical-shanghai-muscle-invasive-bladder-cancer-mibc-likelihood-of-approval/
+B206,CD274,Nebratamig1,Phase 1,Sichuan Baili,https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/therasummary/?INN=nebratamig1&format=Tetraspecific+scFv-IgG-scFv-scFv+(Bispecific+entry+1)&clintrial=Phase-I/II&status=Active&target=TNFRSF9/CD137/4-1BB;PDL1/CD274&yearprop=2023&isotype=na;G1&heavy1=SRSLVESGGGLVQPGGSLRLSCTASGFTISSYHMQWVRQAPGKGLEYIGTISSGGNVYYASSARGRFTISRPSSKNTVDLQMNSLRAEDTAVYYCARDSGYSDPMWGQGTLVTVSS&light1=DVVMTQSPSSVSASVGDRVTITCQASQNIRTYLSWYQQKPGKAPKLLIYAAANLASGVPSRFSGSGSGTDFTLTISDLEPGDAATYYCQSTYLGTDYVGGAFGGGTKVEIK&heavy2=SQSVEESGGGLVQPGGSLRLSCTASGIDLNTYDMIWVRQAPGKGLEWVGIITYSGSRYYANWAKGRFTISKDNTKNTVYLQMNSLRAEDTAVYYCARDYMSGSHLWGQGTLVTVSS&light2=AYDMTQSPSSVSASVGDRVTIKCQASEDIYSFLAWYQQKPGKAPKLLIHSASSLASGVPSRFSGSGSGTDFTLTISSLQPEDFATYYCQQGYGKNNVDNAFGGGTKVEIK&struc100=None;None&struc99=None;None&struc95to98=None;None&yearrec=2023&companies=Sichuan+Baili+Pharmaceutical;SystImmune&cond_approved=na&cond_active=Chronic+lymphocytic+leukaemia;Haematological+malignancies;Non-Hodgkin%27s+lymphoma;Gastric+cancer;Leukaemia;Lung+cancer;Lymphoma;Ovarian+cancer;Solid+tumours;Triple+negative+breast+cancer&cond_disc=na&dev_tech=&notes=scFv-IgG1+portion.+Joint+entry+with+Nebratamig2+(tetraspecific)
+B207,CD274,Pacmilimab,Phase 1/2,CytomX Therapeutics,https://go.drugbank.com/drugs/DB18873
+B208,CD274,Ragistomig,Phase 1,I-Mab Biopharma,https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.2529
+B209,CD274,Retlirafusp,Phase 3,Jiangsu Hengrui Medicine,https://go.drugbank.com/drugs/DB17517/clinical_trials?conditions=DBCOND0028450&phase=3&purpose=treatment&status=recruiting
+B210,CD274,Safimestomig,Phase 2,Mabwell (Shanghai) Bioscience,"https://ir.sagimet.com/news-releases/news-release-details/sagimet-biosciences-announces-publication-results-phase-2b/#:~:text=About%20Phase%202b%20FASCINATE%2D2,using%20AI%2Dbased%20digital%20pathology."
+B211,CD274,Simridarlimab,Phase 3,Innovent Biologics,"https://www.nejm.org/doi/full/10.1056/NEJMoa2216334#:~:text=Methods,PDF%20of%20the%20Research%20Summary."
+B212,CD274,Socazolimab,Phase 1/2,Lee’s Pharmaceutical,https://pubmed.ncbi.nlm.nih.gov/36136294/
+B213,CD274,Solabafusp,Phase 1,Pieris Pharmaceuticals,https://synapse.patsnap.com/drug/4323d89752564e85b2b6aec21bb909ef
+B214,CD274,Sudubrilimab,Phase 3,Zhejiang Hisun Pharmaceutical,https://jamanetwork.com/journals/jama/fullarticle/2812482
+B215,CD274,Sugemalimab,Phase 3,CStone Pharmaceuticals,"https://www.jto.org/article/S1556-0864(22)00362-8/fulltext#:~:text=Sugemalimab%20is%20a%20full%2Dlength,in%20PFS%20compared%20with%20placebo."
+B216,CD274,Tagitanlimab,Phase 3,Sichuan Kelun-Biotech,https://www.onclive.com/view/tagitanlimab-plus-chemotherapy-receives-chinese-approval-for-recurrent-metastatic-nasopharyngeal-cancer
+B217,CD276,Enoblituzumab,Phase 1/2,MacroGenics,https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.TPS5125
+B218,CD276,Ifinatamab,Phase 3,Daiichi Sankyo,https://www.merck.com/news/ideate-esophageal01-phase-3-trial-of-ifinatamab-deruxtecan-initiated-in-certain-patients-with-pretreated-advanced-or-metastatic-esophageal-squamous-cell-carcinoma/
+B219,CD276,Omburtamab,Phase 1/2,Y-mAbs Therapeutics,https://pubmed.ncbi.nlm.nih.gov/36371226/
+B220,CD276,Vobramitamab,Phase 2,MacroGenics,"https://go.drugbank.com/drugs/DB18871#:~:text=Vobramitamab%20duocarmazine%20is%20under%20investigation,Cancer%20and%20Other%20Solid%20Tumors)."
+B222,CD278,Feladilimab,Discontinued,GSK,NULL
+B223,CD278,Rozibafusp,Phase 1,Amgen,https://pmc.ncbi.nlm.nih.gov/articles/PMC9555197/
+B224,CD278,Vopratelimab,Phase 2,Jounce Therapeutics,"https://ascopubs.org/doi/10.1200/JCO.2021.39.15_suppl.TPS9137#:~:text=Methods:%20This%20Phase%202%20open,include%20a%20full%20text%20component."
+B225,CD279,Abazistobart,Phase 2,Sunshine Guojian Pharmaceutical (Shanghai),NULL
+B228,CD279,Acrixolimab,Phase 2,Y-Biologics,"https://www.clinicaltrialsarena.com/news/sanofi-frexalimab-brain-lesions/#:~:text=Frexalimab%20was%20found%20to%20be,sclerosis%20patients%20in%20the%20trial.&text=Frexalimab%20is%20being%20developed%20by,relapsing%20multiple%20sclerosis%20(MS)."
+B229,CD279,Balstilimab,Phase 3,Agenus,https://www.targetedonc.com/view/phase-3-trials-of-botensilimab-balstilimab-move-forward-despite-fda-s-approval-setback
+B230,CD279,Budigalimab,Phase 2,AbbVie,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8783908/#:~:text=Budigalimab%2C%20formerly%20called%20ABBV%2D181,NSCLC%20cohorts%20of%20study%20NCT03000257."
+B231,CD279,Cadonilimab,Phase 3,"Akeso, Inc.",https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)02135-4/fulltext
+B232,CD279,Camrelizumab,Approved,"Jiangsu Hengrui Medicine Co., Ltd","https://www.drugs.com/history/camrelizumab.html#:~:text=The%20U.S.%20Food%20and%20Drug%20Administration%20(FDA),unresectable%20hepatocellular%20carcinoma%20(uHCC)%20in%20May%202023."
+B233,CD279,Cemiplimab,Approved,Regeneron Pharmaceuticals,"https://www.fda.gov/drugs/resources-information-approved-drugs/fda-disco-burst-edition-fda-approval-libtayo-cemiplimab-rwlc-combination-platinum-based-chemotherapy#:~:text=On%20November%208%2C%202022%2C%20the%20FDA%20approved,gene%2C%20anaplastic%20lymphoma%20kinase%2C%20or%20ROS%2D1%20aberrations.&text=The%20main%20efficacy%20outcome%20measure%20was%20overall%20survival."
+B234,CD279,Cetrelimab,Phase 2,Janssen Pharmaceutical Companies,https://pubmed.ncbi.nlm.nih.gov/35298698/
+B235,CD279,Cugrastomig,Phase 3,"Akeso, Inc.","https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.TPS6120#:~:text=In%20a%20first%2Din%2Dhuman,%2C%20and%20%3E1%20primary%20tumor."
+B236,CD279,Dostarlimab,Approved,GSK,"https://www.fda.gov/drugs/resources-information-approved-drugs/fda-expands-endometrial-cancer-indication-dostarlimab-gxly-chemotherapy#:~:text=On%20August%201%2C%202024%2C%20the,high%20(MSI%2DH)."
+B237,CD279,Eciskafusp,Phase 2,Roche (Hoffmann-La Roche),https://forpatients.roche.com/en/trials/cancer/solid-tumors/a-study-to-evaluate-safety-and-anti-tumor-activity-of-r-73278.for-patient.html
+B238,CD279,Enlonstobart,Phase 2,CSPC Zhongqi Pharmaceutical Technology,https://www.sciencedirect.com/science/article/pii/S0090825824011508
+B239,CD279,Ezabenlimab,Phase 2,Boehringer Ingelheim,"https://pubmed.ncbi.nlm.nih.gov/38554156/#:~:text=In%20111%20assessed%20patients%20treated,patient%20populations%20and%20treatment%20settings."
+B240,CD279,Fanastomig,Phase 2,EpimAb Biotherapeutics,https://pmc.ncbi.nlm.nih.gov/articles/PMC12072225/
+B241,CD279,Finotonlimab,Phase 3,Sinocelltech Ltd.,https://pubmed.ncbi.nlm.nih.gov/38942993/
+B242,CD279,Geptanolimab,Phase 2,Genor Biopharma,https://pubmed.ncbi.nlm.nih.gov/33436023/
+B243,CD279,Nivolumab,Approved,Bristol-Myers Squibb,https://web.archive.org/web/20240307180942/https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-nivolumab-combination-cisplatin-and-gemcitabine-unresectable-or-metastatic-urothelial
+B244,CD279,Nofazinlimab,Phase 1,CStone Pharmaceuticals,https://go.drugbank.com/drugs/DB18852
+B245,CD279,Pembrolizumab,Approved,"Merck & Co., Inc.",https://web.archive.org/web/20200629220520/https://www.fda.gov/news-events/press-announcements/fda-approves-first-line-immunotherapy-patients-msi-hdmmr-metastatic-colorectal-cancer
+B246,CD279,Penpulimab,Phase 3,"Akeso, Inc.",https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(23)00431-9/fulltext
+B247,CD279,Pimivalimab,Phase 2,Jounce Therapeutics,https://www.jacionline.org/article/S0091-6749(24)01175-8/fulltext
+B248,CD279,Retifanlimab,Phase 3,Incyte,https://investor.incyte.com/news-releases/news-release-details/incyte-announces-positive-results-phase-3-trial-evaluating
+B249,CD279,Sintilimab,Phase 3,Innovent Biologics,https://www.nature.com/articles/s41467-024-45769-z
+B250,CD279,Spartalizumab,Phase 3,Novartis,https://ascopubs.org/doi/10.1200/JCO.21.01601
+B251,CD279,Tislelizumab,Approved,BeiGene,https://www.onclive.com/view/fda-approves-tislelizumab-plus-chemo-for-pd-l1-unresectable-or-metastatic-gastric-gej-cancer
+B252,CD279,Toripalimab,Approved,Shanghai Junshi Biosciences,https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-toripalimab-tpzi-nasopharyngeal-carcinoma
+B254,CD282,Tomaralimab,Phase 1/2,Opsona Therapeutics,https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-toripalimab-tpzi-nasopharyngeal-carcinoma
+B255,CD284,Paridiprubart,Phase 2/3,Edesa Biotech,https://www.medrxiv.org/content/10.1101/2023.09.21.23295853v1
+B256,CD295,Mibavademab,Phase 2/3,Regeneron Pharmaceuticals,https://synapse.patsnap.com/article/what-clinical-trials-have-been-conducted-for-mibavademab
+B261,CD309,Inlecitug,NULL,NULL,NULL
+B263,CD309,Olinvacimab,Phase 2,PharmAbcine,https://trial.medpath.com/clinical-trial/99fba14133a22389
+B264,CD309,Pulocimab,Phase 3,"Akeso, Inc.",https://ctv.veeva.com/study/a-study-of-ak104-placebo-plus-ak109-placebo-and-paclitaxel-in-gastric-or-gastroesophageal-junction-a
+B265,CD309,Ramucirumab,Approved,Eli Lilly and Company,"https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-ramucirumab-hepatocellular-carcinoma#:~:text=On%20May%2010%2C%202019%2C%20the,been%20previously%20treated%20with%20sorafenib."
+B266,CD314,Azerutamig,Phase 1/2,Dragonfly Therapeutics,https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications
+B267,CD314,Ingitamig,Discontinued,NULL,NULL
+B268,CD314,Tesnatilimab,Discontinued,NULL,NULL
+B270,CD319,Elotuzumab,Approved,Bristol-Myers Squibb,https://news.bms.com/news/details/2018/US-Food-and-Drug-Administration-Approves-Empliciti-elotuzumab-Plus-Pomalidomide-and-Dexamethasone-a-New-Immunotherapy-Combination-for-Certain-Patients-with-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx
+B272,CD326,Edrecolomab,Phase 3,GSK,"https://www.sciencedirect.com/science/article/pii/S0093775401902489#:~:text=Its%20antitumor%20effects%20are%20mediated,stage%20II/III%20rectal%20cancer."
+B273,CD326,Trevotamig,Phase 2,Regeneron Pharmaceuticals,NULL
+B274,CD331,Fazpilodemab,Phase 1/2,Genentech,https://go.drugbank.com/drugs/DB18924
+B275,CD332,Bemarituzumab,Phase 3,Amgen,https://ascopubs.org/doi/10.1200/JCO.2022.40.16_suppl.TPS4164
+B276,CD333,Vofatamab,Discontinued,NULL,NULL
+B277,CD335,Bexatamig,Phase 1/2,Sanofi,https://synapse.patsnap.com/drug/152dd1f17a934fa1bd19e5c1b240045b
+B278,CD340,Anbenitamab, Phase 3,Alphamab Oncology,"https://adisinsight.springer.com/drugs/800046199#:~:text=Most%20Recent%20Events%20*%2027%20Dec%202024,European%20Society%20for%20Medical%20Oncology%20Congress%20(ESMO%2D2024)"
+B280,CD340,Anvatabart,Phase 2/3,Ambrx Biopharma,"https://db.antibodysociety.org/db0/324/#:~:text=NCT05426486%20Phase%202/3%20in%20breast%20cancer%20started%20in%20May%202022.&text=NCT04829604%20Phase%202%20in%20breast,ARX788%20to%20its%20partner%20NovoCodex."
+B281,CD340,Azerutamig,Phase 1/2,GT Biopharma,https://synapse.patsnap.com/drug/c4ff99d5b4e84ce588ebc1e69fc0b205
+B282,CD340,Calotatug,Phase 1,Mersana Therapeutics,"https://www.cancer.gov/research/participate/clinical-trials/intervention/calotatug-ginistinag#:~:text=Clinical%20trials%20are%20research%20studies,one%20is%20right%20for%20you."
+B283,CD340,Caxmotabart, Phase 3,Iksuda Therapeutics,https://synapse.patsnap.com/drug/49452d52d0e24956b3a88ea59f012473
+B284,CD340,Cinrebafusp,Phase 2,Pieris Pharmaceuticals,"https://www.annalsofoncology.org/article/S0923-7534(22)00833-X/fulltext#:~:text=This%20is%20a%20global%2C%20open,safety%2C%20PK%2C%20and%20immunogenicity."
+B285,CD340,Coprelotamab,NULL,NULL,NULL
+B286,CD340,Disitamab, Phase 3,RemeGen,"https://www.targetedonc.com/view/first-line-disitamab-vedotin-toripalimab-shows-benefit-in-her2-la-muc#:~:text=The%20study%20was%20initiated%20in,in%2074%20sites%20across%20China.&text=A%20total%20of%20484%20patients,Jun%20in%20the%20press%20release."
+B287,CD340,Lunaxafusp,NULL,NULL,NULL
+B288,CD340,Margetuximab,Approved,"MacroGenics, Inc.",https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761150
+B289,CD340,Marstacimab, Phase 3,Pfizer,https://www.pfizer.com/news/press-release/press-release-detail/marstacimab-phase-3-data-presented-ash-2023-demonstrate
+B290,CD340,Nesfrotamig,NULL,NULL,NULL
+B291,CD340,Pertuzumab,Approved,Roche(Genentech),https://www.ema.europa.eu/en/medicines/human/EPAR/perjeta
+B292,CD340,Runimotamab,NULL,NULL,NULL
+B293,CD340,Timigutuzumab,NULL,NULL,NULL
+B294,CD340,Trastuzumab,Approved,Roche(Genentech),https://web.archive.org/web/20170128163102/https://www.fda.gov/Drugs/DevelopmentApprovalProcess/HowDrugsareDevelopedandApproved/ApprovalApplications/TherapeuticBiologicApplications/ucm080591.htm
+B295,CD340,Zanidatamab,NULL,NULL,NULL
+B296,CD357,Ragifilimab,Phase 1/2,Agenus,"https://www.nature.com/articles/s41392-024-01939-5#:~:text=A%20phase%20II%20clinical%20trial%20was%20initiated%20to%20evaluate%20the,epsilon/polymerase%20delta%20mutation%20variants."
+B297,CD47,Magrolimab,Phase1/2,Gilead Sciences,doi: 10.1007/s11523-025-01130-y
+B297,CD47, CC-90002,I,Celgene,
+B297,CD47, SRF231,I,Surface Oncology,
+B297,CD47, ALX148,I,ALX Oncology,
+B297,CD47,TT-621,Ia / Ib,Trillium Therapeutics,
+B297,CD47,TTI-622,I,Trillium Therapeutics,
+B297,CD47, AO-176,I,Arch Oncology,
+B297,CD47,IBI188,I,Innovent Biologics ,
